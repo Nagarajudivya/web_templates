@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="chkBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#edf3fd"/>
+      <stop offset="100%" stop-color="#f8fbff"/>
+    </linearGradient>
+    <radialGradient id="chkGlow" cx="400" cy="240" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#edf3fd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chkTooth" x1="295" y1="120" x2="455" y2="365" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#edf3fb"/>
+      <stop offset="100%" stop-color="#d5e1f2"/>
+    </linearGradient>
+    <linearGradient id="chkStem" x1="460" y1="165" x2="565" y2="365" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="chkMirror" x1="455" y1="145" x2="545" y2="235" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+    <filter id="chkShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#64748b" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#chkBg)"/>
+  <circle cx="400" cy="240" r="220" fill="url(#chkGlow)"/>
+  <ellipse cx="400" cy="390" rx="145" ry="18" fill="#cbd5e1" fill-opacity="0.32"/>
+  <g filter="url(#chkShadow)">
+    <g transform="rotate(-7 365 250)">
+      <path d="M312 138 C280 138 260 166 260 202 C260 236 276 260 284 294 C292 328 298 368 326 368 C344 368 348 318 368 318 C388 318 392 368 410 368 C438 368 444 328 452 294 C460 260 476 236 476 202 C476 166 456 138 424 138 C402 138 386 154 368 154 C350 154 334 138 312 138 Z" fill="url(#chkTooth)"/>
+      <path d="M310 156 C290 158 278 180 280 208 C282 228 296 238 304 226 C312 214 316 184 338 168 C326 160 318 155 310 156 Z" fill="#ffffff" fill-opacity="0.92"/>
+    </g>
+    <!-- Soft 3D dental inspection mirror -->
+    <g transform="rotate(24 505 245)">
+      <rect x="498" y="218" width="16" height="145" rx="8" fill="url(#chkStem)"/>
+      <circle cx="506" cy="186" r="46" fill="#f8fafc" stroke="#cbd5e1" stroke-width="6"/>
+      <circle cx="506" cy="186" r="35" fill="url(#chkMirror)"/>
+      <path d="M484 174 C492 162 508 156 524 162" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-opacity="0.85"/>
+    </g>
+  </g>
+</svg>

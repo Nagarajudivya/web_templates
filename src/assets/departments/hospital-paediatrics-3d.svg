@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="hpdBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2effc"/>
+      <stop offset="100%" stop-color="#faf8ff"/>
+    </linearGradient>
+    <filter id="hpdShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#5b4d8c" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#hpdBg)"/>
+  <ellipse cx="400" cy="396" rx="145" ry="15" fill="#ddd6fe" fill-opacity="0.35"/>
+  <g filter="url(#hpdShadow)">
+    <!-- Soft 3D Stethoscope & Warm Family Care Heart -->
+    <path d="M310 144 C310 250 342 288 400 288 C458 288 490 250 490 144" stroke="#0f5e6e" stroke-width="18" stroke-linecap="round"/>
+    <path d="M400 288 V344 C400 364 446 364 468 338" stroke="#14b8a6" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="484" cy="324" r="32" fill="#ffffff" stroke="#0f5e6e" stroke-width="8"/>
+    <path d="M428 166 C428 150 408 140 398 154 C388 140 368 150 368 166 C368 188 398 208 398 208 C398 208 428 188 428 166 Z" fill="#f43f5e"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="hlbBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#edf3fa"/>
+      <stop offset="100%" stop-color="#f8fbff"/>
+    </linearGradient>
+    <filter id="hlbShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#3b5978" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#hlbBg)"/>
+  <ellipse cx="400" cy="396" rx="150" ry="15" fill="#cbd5e1" fill-opacity="0.3"/>
+  <g filter="url(#hlbShadow)">
+    <!-- Pathology Lab Rack & Sealed Vials -->
+    <rect x="272" y="294" width="256" height="44" rx="18" fill="#0f5e6e"/>
+    <rect x="308" y="152" width="44" height="150" rx="22" fill="#ffffff" stroke="#bae6fd" stroke-width="4"/>
+    <rect x="316" y="218" width="28" height="72" rx="14" fill="#38bdf8"/>
+    <rect x="378" y="136" width="44" height="166" rx="22" fill="#ffffff" stroke="#bae6fd" stroke-width="4"/>
+    <rect x="386" y="198" width="28" height="92" rx="14" fill="#14b8a6"/>
+    <rect x="448" y="152" width="44" height="150" rx="22" fill="#ffffff" stroke="#bae6fd" stroke-width="4"/>
+    <rect x="456" y="226" width="28" height="64" rx="14" fill="#fb7185"/>
+  </g>
+</svg>

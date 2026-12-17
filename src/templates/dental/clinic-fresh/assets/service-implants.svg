@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="impBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f0ebfc"/>
+      <stop offset="100%" stop-color="#faf8ff"/>
+    </linearGradient>
+    <radialGradient id="impGlow" cx="400" cy="245" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#f0ebfc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="impCrown" x1="325" y1="110" x2="475" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#edf2fb"/>
+      <stop offset="100%" stop-color="#d6e0f0"/>
+    </linearGradient>
+    <linearGradient id="impScrew" x1="365" y1="255" x2="435" y2="395" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e9eff8"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <filter id="impShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#6d5cae" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#impBg)"/>
+  <circle cx="400" cy="245" r="220" fill="url(#impGlow)"/>
+  <ellipse cx="400" cy="405" rx="95" ry="14" fill="#c4b5fd" fill-opacity="0.28"/>
+  <g filter="url(#impShadow)" transform="rotate(-12 400 250)">
+    <!-- Soft 3D Porcelain Crown -->
+    <path d="M338 112 C314 112 296 134 296 164 C296 202 316 238 344 248 H456 C484 238 504 202 504 164 C504 134 486 112 462 112 C438 112 422 128 400 128 C378 128 362 112 338 112 Z" fill="url(#impCrown)"/>
+    <path d="M336 130 C318 132 310 150 312 174 C314 190 326 198 334 188 C342 178 346 154 366 140 C354 134 344 129 336 130 Z" fill="#ffffff" fill-opacity="0.95"/>
+    <!-- Subtle pearl abutment collar -->
+    <rect x="358" y="248" width="84" height="22" rx="8" fill="#e2e8f0"/>
+    <!-- Smooth 3D ribbed implant fixture -->
+    <rect x="366" y="270" width="68" height="122" rx="22" fill="url(#impScrew)"/>
+    <g stroke="#ffffff" stroke-opacity="0.7" stroke-width="5" stroke-linecap="round">
+      <line x1="370" y1="292" x2="430" y2="300"/>
+      <line x1="370" y1="318" x2="430" y2="326"/>
+      <line x1="370" y1="344" x2="430" y2="352"/>
+      <line x1="374" y1="370" x2="426" y2="378"/>
+    </g>
+  </g>
+</svg>

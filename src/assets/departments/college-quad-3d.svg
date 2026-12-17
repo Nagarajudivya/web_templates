@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="cqdBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#edf6f2"/>
+      <stop offset="100%" stop-color="#f8fcfa"/>
+    </linearGradient>
+    <filter id="cqdShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#285942" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#cqdBg)"/>
+  <g filter="url(#cqdShadow)">
+    <!-- Sunlit College Quad Archways & Campus Trees -->
+    <rect x="242" y="182" width="316" height="170" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="5"/>
+    <path d="M242 182 L400 116 L558 182 Z" fill="#263259"/>
+    <path d="M292 352 V246 C292 224 328 224 328 246 V352" fill="#e2e8f0"/>
+    <path d="M382 352 V246 C382 224 418 224 418 246 V352" fill="#e09f3e" fill-opacity="0.7"/>
+    <path d="M472 352 V246 C472 224 508 224 508 246 V352" fill="#e2e8f0"/>
+    <circle cx="222" cy="300" r="52" fill="#4ade80"/>
+    <circle cx="578" cy="300" r="52" fill="#22c55e"/>
+  </g>
+</svg>

@@ -1,0 +1,607 @@
+.root {
+    min-height: 100vh;
+    background: #faf7f2;
+    color: #241e19;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 90;
+    background: rgba(250, 247, 242, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #e6ddd0;
+}
+
+.nav {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1180px;
+    min-height: 74px;
+    margin: 0 auto;
+    padding: 0.75rem 1.25rem;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #1c1917;
+    text-decoration: none;
+}
+
+.monogram {
+    display: inline-grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border: 1px solid #b48a4e;
+    color: #8f6930;
+    font-size: 1rem;
+}
+
+.menuBtn {
+    padding: 0.45rem 0.9rem;
+    border: 1px solid #d6c8b4;
+    background: #ffffff;
+    color: #1c1917;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.navLinks {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0.35rem;
+    margin: 0;
+    padding: 1rem 1.25rem;
+    list-style: none;
+    background: #faf7f2;
+    border-bottom: 1px solid #e6ddd0;
+}
+
+.navLinksOpen {
+    display: flex;
+}
+
+.navLinks a {
+    display: block;
+    padding: 0.45rem 0.6rem;
+    text-decoration: none;
+    color: #443b33;
+    font-size: 0.92rem;
+    font-weight: 500;
+}
+
+.navLinks a:hover {
+    color: #8f6930;
+}
+
+.navCta {
+    padding: 0.6rem 1.1rem !important;
+    background: #1c1917;
+    color: #faf7f2 !important;
+}
+
+.hero {
+    padding: 3.5rem 0 4.5rem;
+    border-bottom: 1px solid #e6ddd0;
+}
+
+.heroGrid {
+    display: grid;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.eyebrow {
+    margin: 0 0 0.75rem;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #9b7236;
+}
+
+.eyebrowLight {
+    margin: 0 0 0.75rem;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #dfc08c;
+}
+
+.heroTitle {
+    margin: 0 0 1rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.2rem, 4.8vw, 3.6rem);
+    font-weight: 400;
+    line-height: 1.08;
+    color: #1c1917;
+}
+
+.heroSubtitle {
+    max-width: 520px;
+    margin: 0 0 1.75rem;
+    color: #5c5147;
+    font-size: 1.06rem;
+    line-height: 1.65;
+}
+
+.heroActions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+}
+
+.goldBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    padding: 0.85rem 1.5rem;
+    border: 0;
+    background: #1c1917;
+    color: #f6ede0;
+    font: inherit;
+    font-size: 0.92rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.goldBtn:hover {
+    background: #8f6930;
+    color: #ffffff;
+}
+
+.ghostBtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    padding: 0.85rem 1.4rem;
+    border: 1px solid #c9b9a3;
+    background: transparent;
+    color: #1c1917;
+    font: inherit;
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.heroStats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+    margin: 2.25rem 0 0;
+    padding-top: 1.5rem;
+    border-top: 1px solid #e2d8c8;
+}
+
+.heroStats dt {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.45rem;
+    color: #8f6930;
+}
+
+.heroStats dd {
+    margin: 0.2rem 0 0;
+    font-size: 0.84rem;
+    color: #5c5147;
+}
+
+.heroFrame {
+    overflow: hidden;
+    border: 1px solid #d9ccb9;
+    padding: 0.65rem;
+    background: #ffffff;
+    box-shadow: 0 24px 54px rgba(28, 25, 23, 0.12);
+}
+
+.heroImg {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+}
+
+.section {
+    padding: 4.5rem 0;
+    scroll-margin-top: 74px;
+}
+
+.surfaceWarm {
+    background: #f3ede3;
+    border-top: 1px solid #e6ddd0;
+    border-bottom: 1px solid #e6ddd0;
+}
+
+.sectionTitle {
+    margin: 0 0 1.25rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.75rem, 3.5vw, 2.45rem);
+    font-weight: 400;
+    color: #1c1917;
+}
+
+.sectionTitleLight {
+    margin: 0 0 2rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.75rem, 3.5vw, 2.45rem);
+    font-weight: 400;
+    color: #faf7f2;
+}
+
+.bodyText {
+    margin: 0 0 1rem;
+    color: #5c5147;
+    line-height: 1.7;
+}
+
+.aboutGrid {
+    display: grid;
+    gap: 2.5rem;
+    align-items: center;
+    margin-bottom: 3rem;
+}
+
+.aboutPhotoWrap {
+    overflow: hidden;
+    border: 1px solid #ded4c5;
+    background: #ffffff;
+    padding: 0.5rem;
+}
+
+.aboutImg {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+}
+
+.pillarGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.25rem;
+}
+
+.pillarCard {
+    padding: 1.75rem;
+    border: 1px solid #e3d9ca;
+    background: #ffffff;
+}
+
+.numeral {
+    display: inline-block;
+    margin-bottom: 0.75rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.25rem;
+    color: #9b7236;
+}
+
+.pillarCard h3 {
+    margin: 0 0 0.5rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 1.25rem;
+}
+
+.pillarCard p {
+    margin: 0;
+    color: #5c5147;
+}
+
+.sectionHeaderRow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.filterGroup {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+}
+
+.filterPill {
+    padding: 0.45rem 1rem;
+    border: 1px solid #cfc2af;
+    background: #ffffff;
+    color: #443b33;
+    font: inherit;
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.filterPillActive {
+    background: #1c1917;
+    border-color: #1c1917;
+    color: #faf7f2;
+}
+
+.serviceGrid,
+.doctorGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.serviceCard {
+    padding: 1.75rem;
+    border: 1px solid #e0d5c5;
+    background: #ffffff;
+}
+
+.serviceTag {
+    display: inline-block;
+    margin-bottom: 0.75rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #9b7236;
+}
+
+.serviceCard h3 {
+    margin: 0 0 0.5rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 1.3rem;
+}
+
+.serviceCard p {
+    margin: 0;
+    color: #5c5147;
+}
+
+.doctorCard {
+    padding: 1.5rem;
+    border: 1px solid #e6ddd0;
+    background: #ffffff;
+    text-align: center;
+}
+
+.docImageBox {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 1rem;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 2px solid #dfc08c;
+}
+
+.docImageBox img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.doctorCard h3 {
+    margin: 0 0 0.25rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+}
+
+.docRole {
+    margin: 0 0 0.25rem;
+    font-weight: 600;
+    color: #9b7236;
+    font-size: 0.9rem;
+}
+
+.docMeta {
+    margin: 0 0 0.75rem;
+    font-size: 0.84rem;
+    color: #786b5e;
+}
+
+.whyBand {
+    padding: 4.5rem 0;
+    background: #1c1917;
+    color: #faf7f2;
+}
+
+.whyGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.75rem;
+}
+
+.whyItem {
+    padding: 1.5rem;
+    border: 1px solid rgba(223, 192, 140, 0.25);
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.whyIcon {
+    display: inline-grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    margin-bottom: 1rem;
+    border: 1px solid #b48a4e;
+    color: #dfc08c;
+}
+
+.whyItem h3 {
+    margin: 0 0 0.45rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+}
+
+.whyItem p {
+    margin: 0;
+    color: #cfc5b8;
+}
+
+.quoteGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.quoteCard {
+    margin: 0;
+    padding: 1.75rem;
+    border: 1px solid #dfd4c4;
+    background: #ffffff;
+}
+
+.quoteText {
+    margin: 0 0 1rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.quoteCard footer {
+    font-size: 0.86rem;
+    color: #786b5e;
+}
+
+.bookingGrid {
+    display: grid;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+.contactCard {
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    border: 1px solid #e3d9ca;
+    background: #ffffff;
+}
+
+.contactCard p {
+    margin: 0 0 0.65rem;
+}
+
+.hoursList {
+    margin-top: 1rem;
+    padding-top: 0.85rem;
+    border-top: 1px solid #eee5d8;
+}
+
+.hoursList div {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.35rem 0;
+    font-size: 0.9rem;
+    color: #5c5147;
+}
+
+.formBox,
+.successBox {
+    padding: 1.75rem;
+    border: 1px solid #dfd4c4;
+    background: #ffffff;
+}
+
+.field {
+    margin-bottom: 1rem;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-size: 0.86rem;
+    font-weight: 600;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    padding: 0.7rem 0.85rem;
+    border: 1px solid #cfc2af;
+    background: #fcfaf7;
+    font: inherit;
+    color: #1c1917;
+}
+
+.error {
+    display: block;
+    margin-top: 0.25rem;
+    font-size: 0.82rem;
+    color: #b03023;
+}
+
+.footer {
+    padding: 2.5rem 0;
+    background: #14110f;
+    color: #c7bdb0;
+}
+
+.footerInner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.footerBrand {
+    margin: 0 0 0.25rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.2rem;
+    color: #ffffff;
+}
+
+.footerNote {
+    margin: 0;
+    font-size: 0.85rem;
+}
+
+@media (min-width: 820px) {
+    .menuBtn {
+        display: none;
+    }
+
+    .navLinks {
+        position: static;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0;
+        background: transparent;
+        border: 0;
+    }
+}
+
+@media (min-width: 900px) {
+    .heroGrid,
+    .aboutGrid,
+    .bookingGrid {
+        grid-template-columns: 1fr 1fr;
+    }
+}

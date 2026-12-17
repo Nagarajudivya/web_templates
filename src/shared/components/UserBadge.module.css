@@ -1,0 +1,152 @@
+.wrap {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.signInBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 1.15rem;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    color: #f8fafc;
+    font: inherit;
+    font-size: 0.86rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.signInBtn:hover {
+    background: #ffffff;
+    border-color: #ffffff;
+    color: #0b0d13;
+}
+
+.compactBtn {
+    padding: 0.34rem 0.85rem;
+    font-size: 0.8rem;
+}
+
+.userTrigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.25rem 0.35rem;
+    border: 0;
+    background: transparent;
+    color: #f8fafc;
+    font: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: opacity 0.18s ease;
+}
+
+.userTrigger:hover {
+    opacity: 0.85;
+}
+
+.userTrigger:focus-visible {
+    outline: 2px solid #5eead4;
+    outline-offset: 4px;
+    border-radius: 6px;
+}
+
+.compactTrigger {
+    gap: 0.42rem;
+    padding: 0.15rem 0.25rem;
+}
+
+.avatar {
+    display: inline-grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #a78bfa, #38bdf8);
+    color: #071014;
+    font-size: 0.78rem;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+.compactTrigger .avatar {
+    width: 22px;
+    height: 22px;
+    font-size: 0.72rem;
+}
+
+.userName {
+    font-size: 0.98rem;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: #f8fafc;
+    max-width: 160px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.compactTrigger .userName {
+    font-size: 0.86rem;
+}
+
+.chevron {
+    font-size: 0.7rem;
+    color: #94a3b8;
+}
+
+.dropdown {
+    position: absolute;
+    top: calc(100% + 0.65rem);
+    right: 0;
+    z-index: 250;
+    min-width: 210px;
+    padding: 0.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 14px;
+    background: #121724;
+    box-shadow: 0 22px 48px rgba(0, 0, 0, 0.55);
+}
+
+.dropdownHeader {
+    padding: 0.55rem 0.7rem 0.65rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    margin-bottom: 0.35rem;
+}
+
+.dropdownName {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.dropdownEmail {
+    margin: 0.15rem 0 0;
+    font-size: 0.76rem;
+    color: #94a3b8;
+    word-break: break-all;
+}
+
+.signOutBtn {
+    width: 100%;
+    padding: 0.5rem 0.7rem;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #fca5a5;
+    font: inherit;
+    font-size: 0.84rem;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.signOutBtn:hover {
+    background: rgba(239, 68, 68, 0.14);
+}

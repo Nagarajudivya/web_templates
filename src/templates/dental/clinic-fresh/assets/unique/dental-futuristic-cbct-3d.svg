@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="dfcbBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071020"/>
+      <stop offset="100%" stop-color="#0f1f3a"/>
+    </linearGradient>
+    <radialGradient id="dfcbGlow" cx="400" cy="245" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0f1f3a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="dfcbShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#dfcbBg)"/>
+  <circle cx="400" cy="245" r="240" fill="url(#dfcbGlow)"/>
+  <g filter="url(#dfcbShadow)">
+    <rect x="225" y="128" width="350" height="244" rx="22" fill="#0d1b33" stroke="#06b6d4" stroke-width="3"/>
+    <rect x="260" y="164" width="160" height="172" rx="14" fill="#050b16" stroke="#22d3ee" stroke-opacity="0.4" stroke-width="2"/>
+    <circle cx="340" cy="250" r="46" stroke="#22d3ee" stroke-width="5"/>
+    <circle cx="340" cy="250" r="20" fill="#22d3ee" fill-opacity="0.45"/>
+    <rect x="444" y="176" width="96" height="16" rx="8" fill="#67e8f9"/>
+    <rect x="444" y="210" width="84" height="12" rx="6" fill="#38bdf8" fill-opacity="0.6"/>
+    <rect x="444" y="236" width="94" height="12" rx="6" fill="#38bdf8" fill-opacity="0.4"/>
+    <rect x="444" y="280" width="96" height="40" rx="12" fill="#06b6d4" fill-opacity="0.25" stroke="#22d3ee" stroke-width="2"/>
+  </g>
+</svg>

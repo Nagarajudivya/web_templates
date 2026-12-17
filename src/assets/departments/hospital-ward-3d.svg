@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="hwBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eef5f6"/>
+      <stop offset="100%" stop-color="#f9fcfd"/>
+    </linearGradient>
+    <filter id="hwShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0f5e6e" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#hwBg)"/>
+  <ellipse cx="400" cy="396" rx="170" ry="15" fill="#cbd5e1" fill-opacity="0.32"/>
+  <g filter="url(#hwShadow)">
+    <!-- Clean 3D Patient Recovery Room Bed & Vital Monitor -->
+    <rect x="240" y="250" width="290" height="96" rx="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="5"/>
+    <rect x="256" y="198" width="90" height="56" rx="20" fill="#14b8a6" fill-opacity="0.8"/>
+    <rect x="330" y="250" width="196" height="62" rx="18" fill="#e6f4f7"/>
+    <!-- Beside ICU / Telemetry Monitor -->
+    <rect x="492" y="138" width="96" height="74" rx="16" fill="#0f5e6e" stroke="#ffffff" stroke-width="4"/>
+    <path d="M506 176 H522 L532 156 L546 196 L556 176 H574" stroke="#5eead4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

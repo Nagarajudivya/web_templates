@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bslBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e3f2f4"/>
+      <stop offset="100%" stop-color="#f5fafb"/>
+    </linearGradient>
+    <filter id="bslShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#084f57" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#bslBg)"/>
+  <ellipse cx="400" cy="396" rx="185" ry="16" fill="#0b6e78" fill-opacity="0.14"/>
+  <g filter="url(#bslShadow)">
+    <rect x="210" y="140" width="380" height="225" rx="28" fill="#ffffff" stroke="#bae6fd" stroke-width="4"/>
+    <rect x="248" y="180" width="160" height="115" rx="20" fill="#e3f2f4"/>
+    <path d="M298 228 C298 205 358 205 358 228 C358 256 344 282 328 282 C312 282 298 256 298 228 Z" fill="#0b6e78" fill-opacity="0.88"/>
+    <rect x="432" y="192" width="122" height="20" rx="10" fill="#084f57"/>
+    <rect x="432" y="226" width="102" height="14" rx="7" fill="#64748b" fill-opacity="0.55"/>
+    <rect x="432" y="254" width="116" height="14" rx="7" fill="#64748b" fill-opacity="0.4"/>
+    <rect x="432" y="286" width="98" height="34" rx="17" fill="#f4b740"/>
+  </g>
+</svg>

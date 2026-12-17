@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="novcBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050a14"/>
+      <stop offset="100%" stop-color="#0b182e"/>
+    </linearGradient>
+    <radialGradient id="novcGlow" cx="400" cy="245" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0b182e" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="novcShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#novcBg)"/>
+  <circle cx="400" cy="245" r="240" fill="url(#novcGlow)"/>
+  <g filter="url(#novcShadow)">
+    <rect x="215" y="130" width="370" height="240" rx="24" fill="#091529" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="3"/>
+    <rect x="265" y="176" width="130" height="148" rx="16" fill="#050a14" stroke="#06b6d4" stroke-width="3"/>
+    <polygon points="330,204 374,284 286,284" fill="#22d3ee" fill-opacity="0.3" stroke="#67e8f9" stroke-width="3"/>
+    <rect x="424" y="190" width="120" height="20" rx="10" fill="#22d3ee"/>
+    <rect x="424" y="232" width="100" height="14" rx="7" fill="#38bdf8" fill-opacity="0.5"/>
+    <rect x="424" y="264" width="112" height="14" rx="7" fill="#38bdf8" fill-opacity="0.35"/>
+  </g>
+</svg>

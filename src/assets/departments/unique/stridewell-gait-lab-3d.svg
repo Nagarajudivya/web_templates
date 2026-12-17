@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="sglSky" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1322"/>
+      <stop offset="100%" stop-color="#13223b"/>
+    </linearGradient>
+    <radialGradient id="sglLight" cx="400" cy="190" r="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sglSky)"/>
+  <rect width="800" height="500" fill="url(#sglLight)"/>
+  <rect x="0" y="350" width="800" height="150" fill="#0f172a"/>
+  <rect x="85" y="95" width="630" height="275" rx="22" fill="#09101d" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="3"/>
+  <line x1="120" y1="295" x2="680" y2="295" stroke="#1e293b" stroke-width="3"/>
+  <line x1="120" y1="225" x2="680" y2="225" stroke="#1e293b" stroke-width="3"/>
+  <path d="M135 312 C210 210 275 180 340 245 C405 310 475 160 545 190 C605 215 645 155 675 140" stroke="#38bdf8" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="245" cy="202" r="12" fill="#ffffff" stroke="#0284c7" stroke-width="4"/>
+  <circle cx="475" cy="184" r="12" fill="#ffffff" stroke="#0284c7" stroke-width="4"/>
+  <circle cx="675" cy="140" r="14" fill="#38bdf8"/>
+</svg>

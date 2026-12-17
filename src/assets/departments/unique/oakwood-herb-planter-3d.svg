@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="ohpSky" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e8f5e9"/>
+      <stop offset="100%" stop-color="#fbf8f2"/>
+    </linearGradient>
+    <radialGradient id="ohpLight" cx="400" cy="190" r="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#ohpSky)"/>
+  <rect width="800" height="500" fill="url(#ohpLight)"/>
+  <rect x="0" y="355" width="800" height="145" fill="#bbf7d0" fill-opacity="0.45"/>
+  <rect x="115" y="240" width="570" height="145" rx="24" fill="#92400e"/>
+  <rect x="105" y="228" width="590" height="32" rx="14" fill="#b45309"/>
+  <path d="M210 228 C185 130 265 110 275 228 Z" fill="#15803d"/>
+  <path d="M340 228 C320 115 415 100 418 228 Z" fill="#4d7c0f"/>
+  <path d="M480 228 C465 125 555 115 562 228 Z" fill="#16a34a"/>
+  <circle cx="240" cy="145" r="16" fill="#fde047"/>
+  <circle cx="520" cy="140" r="16" fill="#fb923c"/>
+</svg>

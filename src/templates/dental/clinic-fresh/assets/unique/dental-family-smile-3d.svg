@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="dfamBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff4eb"/>
+      <stop offset="100%" stop-color="#ffe8d8"/>
+    </linearGradient>
+    <radialGradient id="dfamGlow" cx="400" cy="245" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e05d44" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffe8d8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="dfamShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#9f3b27" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#dfamBg)"/>
+  <circle cx="400" cy="245" r="240" fill="url(#dfamGlow)"/>
+  <g filter="url(#dfamShadow)">
+    <ellipse cx="400" cy="394" rx="180" ry="18" fill="#e05d44" fill-opacity="0.16"/>
+    <rect x="250" y="128" width="142" height="196" rx="46" fill="#ffffff" stroke="#fed7aa" stroke-width="4"/>
+    <rect x="408" y="156" width="142" height="168" rx="46" fill="#fffaf4" stroke="#99f6e4" stroke-width="4"/>
+    <circle cx="321" cy="204" r="34" fill="#e05d44" fill-opacity="0.18"/>
+    <path d="M298 206 Q321 228 344 206" stroke="#e05d44" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="479" cy="224" r="30" fill="#2b7a78" fill-opacity="0.2"/>
+    <path d="M460 226 Q479 245 498 226" stroke="#2b7a78" stroke-width="6" stroke-linecap="round"/>
+    <path d="M388 124 L398 140 L414 144 L402 156 L405 172 L388 164 L371 172 L374 156 L362 144 L378 140 Z" fill="#f59e0b"/>
+  </g>
+</svg>

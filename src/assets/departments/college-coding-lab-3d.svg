@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="cclBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eaf1fc"/>
+      <stop offset="100%" stop-color="#f7faff"/>
+    </linearGradient>
+    <filter id="cclShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#1e294b" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#cclBg)"/>
+  <ellipse cx="400" cy="396" rx="165" ry="15" fill="#cbd5e1" fill-opacity="0.35"/>
+  <g filter="url(#cclShadow)">
+    <!-- Soft 3D CS / AI Workstation Screen -->
+    <rect x="236" y="128" width="328" height="204" rx="28" fill="#17203b" stroke="#ffffff" stroke-width="6"/>
+    <rect x="372" y="332" width="56" height="36" fill="#cbd5e1"/>
+    <rect x="330" y="362" width="140" height="16" rx="8" fill="#94a3b8"/>
+    <!-- Code brackets & neural link -->
+    <path d="M326 202 L292 230 L326 258" stroke="#38bdf8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M474 202 L508 230 L474 258" stroke="#38bdf8" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M416 190 L384 270" stroke="#e09f3e" stroke-width="10" stroke-linecap="round"/>
+  </g>
+</svg>

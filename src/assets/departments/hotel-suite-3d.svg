@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="hsBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#edf4f5"/>
+      <stop offset="100%" stop-color="#f8fbfc"/>
+    </linearGradient>
+    <filter id="hsShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#1f4d57" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#hsBg)"/>
+  <ellipse cx="400" cy="396" rx="175" ry="16" fill="#cbd5e1" fill-opacity="0.35"/>
+  <g filter="url(#hsShadow)">
+    <!-- Boutique Hotel King Suite Bed & Lamps -->
+    <rect x="242" y="148" width="316" height="140" rx="28" fill="#1f4d57"/>
+    <rect x="276" y="176" width="112" height="58" rx="18" fill="#ffffff"/>
+    <rect x="412" y="176" width="112" height="58" rx="18" fill="#ffffff"/>
+    <rect x="226" y="232" width="348" height="128" rx="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="5"/>
+    <rect x="226" y="302" width="348" height="44" rx="16" fill="#d4af6a"/>
+    <circle cx="210" cy="184" r="22" fill="#fef3c7" stroke="#d4af6a" stroke-width="4"/>
+    <circle cx="590" cy="184" r="22" fill="#fef3c7" stroke="#d4af6a" stroke-width="4"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="obslBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090b10"/>
+      <stop offset="100%" stop-color="#141925"/>
+    </linearGradient>
+    <radialGradient id="obslGlow" cx="400" cy="245" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e2b872" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#141925" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="obslShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#obslBg)"/>
+  <circle cx="400" cy="245" r="240" fill="url(#obslGlow)"/>
+  <g filter="url(#obslShadow)">
+    <rect x="215" y="135" width="370" height="230" rx="26" fill="#121722" stroke="#e2b872" stroke-opacity="0.45" stroke-width="3"/>
+    <circle cx="340" cy="250" r="58" stroke="#e2b872" stroke-width="4"/>
+    <line x1="250" y1="250" x2="540" y2="250" stroke="#e2b872" stroke-width="3" stroke-dasharray="8 8"/>
+    <circle cx="475" cy="250" r="24" fill="#e2b872" fill-opacity="0.82"/>
+  </g>
+</svg>

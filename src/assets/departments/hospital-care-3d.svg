@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="hspBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eaf6f7"/>
+      <stop offset="100%" stop-color="#f7fcfd"/>
+    </linearGradient>
+    <radialGradient id="hspGlow" cx="400" cy="245" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#eaf6f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hspBlock" x1="280" y1="125" x2="520" y2="365" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#ecf5f8"/>
+      <stop offset="100%" stop-color="#d2e6ec"/>
+    </linearGradient>
+    <filter id="hspShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#4e7985" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#hspBg)"/>
+  <circle cx="400" cy="245" r="220" fill="url(#hspGlow)"/>
+  <ellipse cx="400" cy="392" rx="135" ry="15" fill="#cbd5e1" fill-opacity="0.28"/>
+  <g filter="url(#hspShadow)" transform="rotate(-6 400 250)">
+    <rect x="278" y="130" width="244" height="236" rx="54" fill="url(#hspBlock)" stroke="#ffffff" stroke-width="5"/>
+    <rect x="378" y="182" width="44" height="132" rx="18" fill="#0f766e"/>
+    <rect x="334" y="226" width="132" height="44" rx="18" fill="#14b8a6"/>
+  </g>
+</svg>

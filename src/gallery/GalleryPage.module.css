@@ -1,0 +1,217 @@
+.page {
+    --g-bg: #0b0d13;
+    --g-surface: #12151f;
+    --g-border: rgba(255, 255, 255, 0.1);
+    --g-text: #f8fafc;
+    --g-muted: #94a3b8;
+    --g-accent: #5eead4;
+    min-height: 100vh;
+    overflow-x: clip;
+    background: var(--g-bg);
+    color: var(--g-text);
+}
+
+.container {
+    width: 100%;
+    max-width: 1560px;
+    margin: 0 auto;
+    padding: 0 clamp(1.25rem, 2.8vw, 2.75rem);
+}
+
+.srOnly {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+/* ===== Clean Minimalist Hero ===== */
+.hero {
+    padding: clamp(3rem, 5.5vw, 4.75rem) 0 clamp(2rem, 3.5vw, 3rem);
+    background: radial-gradient(circle at 75% 5%, rgba(167, 139, 250, 0.08), transparent 46%),
+                radial-gradient(circle at 20% 20%, rgba(45, 212, 191, 0.06), transparent 40%);
+}
+
+.eyebrow {
+    margin: 0 0 1.1rem;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--g-muted);
+}
+
+.heroTitle {
+    max-width: 14ch;
+    margin: 0 0 1.25rem;
+    font-size: clamp(2.8rem, 6vw, 4.9rem);
+    font-weight: 700;
+    line-height: 1.03;
+    letter-spacing: -0.036em;
+    color: #ffffff;
+}
+
+.heroLead {
+    max-width: 58ch;
+    margin: 0 0 2.5rem;
+    color: var(--g-muted);
+    font-size: clamp(1rem, 1.2vw, 1.12rem);
+    line-height: 1.65;
+}
+
+/* ===== Filter Pills + Search Toolbar ===== */
+.filterToolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem 1.5rem;
+}
+
+.filterPills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+}
+
+.filterPill {
+    padding: 0.52rem 1.05rem;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.03);
+    color: #cbd5e1;
+    font: inherit;
+    font-size: 0.84rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.filterPill:hover {
+    border-color: rgba(255, 255, 255, 0.35);
+    color: #ffffff;
+}
+
+.filterPillActive {
+    background: #e9d5ff;
+    border-color: #e9d5ff;
+    color: #0b0d13;
+    font-weight: 700;
+}
+
+.searchWrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-width: min(260px, 100%);
+    padding: 0.52rem 0.95rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+    color: var(--g-muted);
+}
+
+.searchInput {
+    width: 100%;
+    border: 0;
+    background: transparent;
+    color: #ffffff;
+    font: inherit;
+    font-size: 0.88rem;
+}
+
+.searchInput::placeholder {
+    color: #64748b;
+}
+
+.searchInput:focus {
+    outline: none;
+}
+
+/* ===== Large 2-Column Showcase Grid ===== */
+.catalogSection {
+    padding: clamp(1.5rem, 3vw, 2.5rem) 0 clamp(4rem, 6vw, 5.5rem);
+    scroll-margin-top: 90px;
+}
+
+.groupsStack {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(3.5rem, 6vw, 5.25rem);
+}
+
+.categoryGroup {
+    scroll-margin-top: 90px;
+}
+
+.catalogHeader {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.85rem;
+}
+
+.sectionTitle {
+    margin: 0 0 0.3rem;
+    font-size: clamp(1.9rem, 3vw, 2.5rem);
+    font-weight: 500;
+    letter-spacing: -0.025em;
+    color: #ffffff;
+}
+
+.categorySummary {
+    margin: 0;
+    color: var(--g-muted);
+    font-size: 0.94rem;
+}
+
+.countBadge {
+    font-size: clamp(1.5rem, 2.4vw, 2rem);
+    font-weight: 400;
+    color: #c4b5fd;
+    letter-spacing: -0.02em;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+@media (min-width: 860px) {
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 3.25rem 2.25rem;
+    }
+}
+
+.emptyState {
+    padding: 3rem 1.5rem;
+    border: 1px dashed var(--g-border);
+    border-radius: 16px;
+    text-align: center;
+    color: var(--g-muted);
+}
+
+.resetBtn {
+    margin-top: 1rem;
+    padding: 0.65rem 1.3rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    color: #ffffff;
+    font: inherit;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.filterPill:focus-visible,
+.resetBtn:focus-visible {
+    outline: 2px solid #c4b5fd;
+    outline-offset: 2px;
+}

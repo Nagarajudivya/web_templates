@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="vpourSky" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2f7ec"/>
+      <stop offset="100%" stop-color="#e7efd8"/>
+    </linearGradient>
+    <radialGradient id="vpourLight" cx="400" cy="190" r="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#vpourSky)"/>
+  <rect width="800" height="500" fill="url(#vpourLight)"/>
+  <rect x="0" y="345" width="800" height="155" fill="#d8cbb8"/>
+  <path d="M310 120 H490 L438 220 H362 Z" fill="#ffffff" stroke="#4d7c0f" stroke-width="6"/>
+  <rect x="342" y="232" width="116" height="130" rx="28" fill="#78350f" fill-opacity="0.9"/>
+  <ellipse cx="400" cy="236" rx="52" ry="12" fill="#92400e"/>
+  <circle cx="215" cy="315" r="52" fill="#ffffff" stroke="#d6c5ad" stroke-width="5"/>
+  <circle cx="215" cy="315" r="36" fill="#78350f" fill-opacity="0.82"/>
+  <path d="M555 290 C605 225 660 225 660 290 C660 330 610 355 555 345 Z" fill="#65a30d" fill-opacity="0.72"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <linearGradient id="bgR" x1="0" y1="0" x2="320" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#dceef2"/>
+      <stop offset="100%" stop-color="#f4f9fb"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#bgR)"/>
+  <!-- Shoulders & white coat -->
+  <path d="M52 320 C58 242 104 216 160 216 C216 216 262 242 268 320 Z" fill="#ffffff" stroke="#d5e5e8" stroke-width="2"/>
+  <path d="M130 218 L160 282 L190 218 Z" fill="#084f57"/>
+  <!-- Neck & Face -->
+  <rect x="140" y="176" width="40" height="46" rx="16" fill="#ce8e65"/>
+  <ellipse cx="160" cy="136" rx="45" ry="52" fill="#d99a70"/>
+  <!-- Hair -->
+  <path d="M114 128 C114 82 135 66 160 66 C188 66 206 84 206 128 C196 102 180 94 160 94 C138 94 124 102 114 128 Z" fill="#1e293b"/>
+  <!-- Glasses -->
+  <rect x="128" y="124" width="26" height="18" rx="6" stroke="#334155" stroke-width="2.5"/>
+  <rect x="166" y="124" width="26" height="18" rx="6" stroke="#334155" stroke-width="2.5"/>
+  <line x1="154" y1="132" x2="166" y2="132" stroke="#334155" stroke-width="2.5"/>
+  <circle cx="141" cy="133" r="3" fill="#1e293b"/>
+  <circle cx="179" cy="133" r="3" fill="#1e293b"/>
+  <path d="M146 158 C154 166 166 166 174 158" stroke="#7c3f28" stroke-width="3" stroke-linecap="round"/>
+</svg>

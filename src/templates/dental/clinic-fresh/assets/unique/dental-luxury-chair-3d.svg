@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="dluxBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#faf5ec"/>
+      <stop offset="100%" stop-color="#f2e8d5"/>
+    </linearGradient>
+    <radialGradient id="dluxGlow" cx="400" cy="245" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d4af6a" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#f2e8d5" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="dluxShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#7c5e2b" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#dluxBg)"/>
+  <circle cx="400" cy="245" r="240" fill="url(#dluxGlow)"/>
+  <g filter="url(#dluxShadow)">
+    <ellipse cx="400" cy="396" rx="185" ry="18" fill="#d4af6a" fill-opacity="0.22"/>
+    <rect x="260" y="140" width="280" height="210" rx="34" fill="#ffffff" stroke="#e7d9bf" stroke-width="4"/>
+    <rect x="305" y="175" width="190" height="96" rx="22" fill="#1c1917"/>
+    <path d="M350 223 Q400 258 450 223" stroke="#d4af6a" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="368" cy="212" r="7" fill="#d4af6a"/>
+    <circle cx="432" cy="212" r="7" fill="#d4af6a"/>
+    <rect x="320" y="294" width="160" height="22" rx="11" fill="#d4af6a" fill-opacity="0.85"/>
+  </g>
+</svg>

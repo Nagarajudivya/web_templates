@@ -1,0 +1,118 @@
+.footer {
+    padding: clamp(3.5rem, 6vw, 4.75rem) 0 2rem;
+    background: #03050d;
+    border-top: 1px solid rgba(255, 255, 255, 0.09);
+    color: #94a3b8;
+}
+
+.container {
+    max-width: 1360px;
+    margin: 0 auto;
+    padding: 0 clamp(1.25rem, 3vw, 2.5rem);
+}
+
+.topGrid {
+    display: grid;
+    gap: 2.25rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.brandRow {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.9rem;
+}
+
+.logoMark {
+    display: inline-grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #14b8a6, #8b5cf6);
+    color: #041014;
+    flex-shrink: 0;
+}
+
+.brandName {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.tagline {
+    margin: 0.1rem 0 0;
+    font-size: 0.78rem;
+    color: #5eead4;
+}
+
+.desc {
+    margin: 0;
+    max-width: 360px;
+    font-size: 0.9rem;
+    line-height: 1.65;
+}
+
+.linkCol h3 {
+    margin: 0 0 0.85rem;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.linkCol ul {
+    display: grid;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.linkCol a {
+    font-size: 0.88rem;
+    color: #94a3b8;
+    text-decoration: none;
+    transition: color 0.15s ease;
+}
+
+.linkCol a:hover {
+    color: #5eead4;
+}
+
+.directContact {
+    display: grid;
+    gap: 0.45rem;
+    margin-top: 1.1rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.waLink {
+    color: #4ade80 !important;
+    font-weight: 600;
+}
+
+.bottomBar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding-top: 1.5rem;
+    font-size: 0.83rem;
+    color: #64748b;
+}
+
+.bottomBar p {
+    margin: 0;
+}
+
+@media (min-width: 768px) {
+    .topGrid {
+        grid-template-columns: 1.4fr 0.7fr 1fr 1fr;
+    }
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="obgSky" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d9f2e1"/>
+      <stop offset="100%" stop-color="#fbf8f2"/>
+    </linearGradient>
+    <radialGradient id="obgLight" cx="400" cy="190" r="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#obgSky)"/>
+  <rect width="800" height="500" fill="url(#obgLight)"/>
+  <rect x="0" y="330" width="800" height="170" fill="#86efac" fill-opacity="0.4"/>
+  <path d="M0 370 Q240 315 480 355 T800 340 V500 H0 Z" fill="#4d7c0f" fill-opacity="0.22"/>
+  <circle cx="145" cy="185" r="105" fill="#15803d" fill-opacity="0.82"/>
+  <circle cx="245" cy="165" r="95" fill="#4d7c0f" fill-opacity="0.86"/>
+  <rect x="178" y="240" width="32" height="130" rx="10" fill="#78350f"/>
+  <!-- Timber Montessori play bridge & garden boxes -->
+  <path d="M295 360 Q435 280 575 360" stroke="#a16207" stroke-width="24" stroke-linecap="round"/>
+  <path d="M295 360 Q435 280 575 360" stroke="#fde68a" stroke-width="8" stroke-linecap="round"/>
+  <rect x="590" y="295" width="150" height="82" rx="16" fill="#92400e"/>
+  <circle cx="628" cy="278" r="24" fill="#65a30d"/>
+  <circle cx="668" cy="268" r="28" fill="#16a34a"/>
+  <circle cx="712" cy="280" r="22" fill="#84cc16"/>
+  <circle cx="680" cy="88" r="46" fill="#fde047" fill-opacity="0.75"/>
+</svg>

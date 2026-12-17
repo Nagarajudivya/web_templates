@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <linearGradient id="bgA" x1="0" y1="0" x2="320" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d8eff2"/>
+      <stop offset="100%" stop-color="#f2f9fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#bgA)"/>
+  <circle cx="160" cy="128" r="56" fill="#2c3e45"/>
+  <!-- Shoulders & white coat -->
+  <path d="M56 320 C62 246 105 220 160 220 C215 220 258 246 264 320 Z" fill="#ffffff" stroke="#d5e5e8" stroke-width="2"/>
+  <!-- Teal scrubs V-neck -->
+  <path d="M128 222 L160 284 L192 222 Z" fill="#0b6e78"/>
+  <!-- Coat lapels -->
+  <path d="M128 222 L144 276 L112 268 Z" fill="#eef5f6"/>
+  <path d="M192 222 L176 276 L208 268 Z" fill="#eef5f6"/>
+  <!-- Neck & Face -->
+  <rect x="142" y="178" width="36" height="48" rx="16" fill="#d99b72"/>
+  <ellipse cx="160" cy="138" rx="44" ry="52" fill="#e2a880"/>
+  <!-- Hair -->
+  <path d="M114 134 C112 88 134 68 164 68 C194 68 208 92 206 134 C198 106 184 94 160 94 C138 94 122 108 114 134 Z" fill="#1e293b"/>
+  <!-- Gentle facial features -->
+  <circle cx="143" cy="134" r="3.5" fill="#1e293b"/>
+  <circle cx="177" cy="134" r="3.5" fill="#1e293b"/>
+  <path d="M146 158 C154 166 166 166 174 158" stroke="#8c4a32" stroke-width="3" stroke-linecap="round"/>
+  <!-- Stethoscope accent -->
+  <path d="M124 226 C116 265 130 296 160 296 C190 296 204 265 196 226" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+</svg>

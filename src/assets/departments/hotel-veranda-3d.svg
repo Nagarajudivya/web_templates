@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="hvBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eaf4f2"/>
+      <stop offset="100%" stop-color="#f7fbfa"/>
+    </linearGradient>
+    <filter id="hvShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#1f4d57" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#hvBg)"/>
+  <ellipse cx="400" cy="396" rx="165" ry="15" fill="#cbd5e1" fill-opacity="0.3"/>
+  <g filter="url(#hvShadow)">
+    <!-- Terrace Lounge Chair & Sun Umbrella -->
+    <path d="M262 212 C262 132 538 132 538 212 Z" fill="#1f4d57"/>
+    <rect x="394" y="212" width="12" height="148" rx="6" fill="#cbd5e1"/>
+    <rect x="266" y="286" width="268" height="44" rx="22" fill="#ffffff" stroke="#d4af6a" stroke-width="5"/>
+    <path d="M276 286 C276 254 328 242 356 286 Z" fill="#d4af6a"/>
+  </g>
+</svg>

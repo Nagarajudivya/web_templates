@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="cmpBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eef2fc"/>
+      <stop offset="100%" stop-color="#f8faff"/>
+    </linearGradient>
+    <radialGradient id="cmpGlow" cx="400" cy="245" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#eef2fc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cmpPage" x1="250" y1="150" x2="550" y2="355" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#eef3fb"/>
+      <stop offset="100%" stop-color="#d7e1f2"/>
+    </linearGradient>
+    <filter id="cmpShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#536391" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#cmpBg)"/>
+  <circle cx="400" cy="245" r="220" fill="url(#cmpGlow)"/>
+  <ellipse cx="400" cy="390" rx="165" ry="16" fill="#cbd5e1" fill-opacity="0.28"/>
+  <g filter="url(#cmpShadow)" transform="rotate(-6 400 255)">
+    <!-- Soft 3D Open Academic Book / STEM Notebook -->
+    <path d="M236 168 C294 148 352 154 400 182 V352 C352 328 294 324 236 340 V168 Z" fill="url(#cmpPage)" stroke="#ffffff" stroke-width="4"/>
+    <path d="M564 168 C506 148 448 154 400 182 V352 C448 328 506 324 564 340 V168 Z" fill="url(#cmpPage)" stroke="#ffffff" stroke-width="4"/>
+    <!-- Floating STEM Atom Rings -->
+    <ellipse cx="490" cy="154" rx="52" ry="20" transform="rotate(-24 490 154)" stroke="#818cf8" stroke-width="5" fill="none"/>
+    <ellipse cx="490" cy="154" rx="52" ry="20" transform="rotate(36 490 154)" stroke="#60a5fa" stroke-width="5" fill="none"/>
+    <circle cx="490" cy="154" r="11" fill="#6366f1"/>
+  </g>
+</svg>

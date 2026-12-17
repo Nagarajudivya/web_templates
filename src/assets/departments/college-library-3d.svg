@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="clbBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#edf0f8"/>
+      <stop offset="100%" stop-color="#f8f9fc"/>
+    </linearGradient>
+    <filter id="clbShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#263259" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#clbBg)"/>
+  <ellipse cx="400" cy="396" rx="170" ry="15" fill="#cbd5e1" fill-opacity="0.35"/>
+  <g filter="url(#clbShadow)">
+    <!-- Soft 3D University Library Book Stack & Reading Lamp -->
+    <rect x="260" y="302" width="236" height="52" rx="16" fill="#263259"/>
+    <rect x="278" y="246" width="212" height="52" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="4"/>
+    <rect x="296" y="192" width="184" height="50" rx="16" fill="#e09f3e"/>
+    <!-- Brass Study Lamp -->
+    <path d="M510 354 V196 C510 156 474 142 444 156" stroke="#e09f3e" stroke-width="10" stroke-linecap="round"/>
+    <path d="M412 168 C422 138 468 138 478 168 Z" fill="#263259"/>
+    <ellipse cx="445" cy="184" rx="22" ry="8" fill="#fef08a"/>
+  </g>
+</svg>

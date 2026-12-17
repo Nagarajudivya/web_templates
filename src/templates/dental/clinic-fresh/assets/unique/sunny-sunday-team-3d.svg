@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="suntBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#effaf8"/>
+      <stop offset="100%" stop-color="#fff6ee"/>
+    </linearGradient>
+    <radialGradient id="suntGlow" cx="400" cy="245" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2b7a78" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#fff6ee" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="suntShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#1b4d4b" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#suntBg)"/>
+  <circle cx="400" cy="245" r="240" fill="url(#suntGlow)"/>
+  <g filter="url(#suntShadow)">
+    <rect x="220" y="140" width="360" height="220" rx="34" fill="#ffffff" stroke="#bce3df" stroke-width="4"/>
+    <circle cx="330" cy="235" r="44" fill="#e05d44" fill-opacity="0.22" stroke="#e05d44" stroke-width="4"/>
+    <circle cx="470" cy="235" r="44" fill="#2b7a78" fill-opacity="0.22" stroke="#2b7a78" stroke-width="4"/>
+    <circle cx="400" cy="252" r="32" fill="#f59e0b" fill-opacity="0.28" stroke="#f59e0b" stroke-width="4"/>
+  </g>
+</svg>

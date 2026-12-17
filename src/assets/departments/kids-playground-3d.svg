@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="kpBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eefaf4"/>
+      <stop offset="100%" stop-color="#f9fdfb"/>
+    </linearGradient>
+    <radialGradient id="kpGlow" cx="400" cy="240" r="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#eefaf4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="kpShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#3f7356" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#kpBg)"/>
+  <circle cx="400" cy="240" r="230" fill="url(#kpGlow)"/>
+  <g filter="url(#kpShadow)">
+    <!-- Soft green play turf mound -->
+    <path d="M180 370 C240 315 560 315 620 370 Z" fill="#86efac"/>
+    <!-- Smiling sun orb -->
+    <circle cx="535" cy="145" r="46" fill="#fde047"/>
+    <!-- Soft 3D Wooden Play Slide & Arch -->
+    <rect x="260" y="180" width="96" height="172" rx="20" fill="#ffffff" stroke="#fde68a" stroke-width="5"/>
+    <path d="M260 180 L308 134 L356 180 Z" fill="#fb923c"/>
+    <path d="M342 232 C398 232 424 316 518 338 L508 358 C406 336 378 256 342 256 Z" fill="#38bdf8"/>
+    <circle cx="308" cy="212" r="18" fill="#fef3c7"/>
+  </g>
+</svg>

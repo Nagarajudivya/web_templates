@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="hcsSky" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f4f4f5"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <radialGradient id="hcsLight" cx="400" cy="190" r="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#hcsSky)"/>
+  <rect width="800" height="500" fill="url(#hcsLight)"/>
+  <rect x="95" y="85" width="610" height="330" rx="20" fill="#111827"/>
+  <circle cx="145" cy="128" r="9" fill="#ef4444"/>
+  <circle cx="175" cy="128" r="9" fill="#f59e0b"/>
+  <circle cx="205" cy="128" r="9" fill="#10b981"/>
+  <rect x="145" y="175" width="225" height="22" rx="6" fill="#818cf8"/>
+  <rect x="145" y="218" width="350" height="20" rx="6" fill="#34d399"/>
+  <rect x="185" y="260" width="295" height="20" rx="6" fill="#fbbf24"/>
+  <rect x="185" y="302" width="240" height="20" rx="6" fill="#94a3b8"/>
+  <rect x="145" y="346" width="170" height="40" rx="10" fill="#4f46e5"/>
+</svg>

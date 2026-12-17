@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="dclSky" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131829"/>
+      <stop offset="100%" stop-color="#090b12"/>
+    </linearGradient>
+    <radialGradient id="dclLight" cx="400" cy="190" r="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#dclSky)"/>
+  <rect width="800" height="500" fill="url(#dclLight)"/>
+  <!-- Twilight sandstone colonnade & reflection pool -->
+  <rect x="0" y="355" width="800" height="145" fill="#0d1829"/>
+  <rect x="140" y="365" width="520" height="120" rx="18" fill="#13263d" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="2"/>
+  <path d="M50 355 V110 C50 30 230 30 230 110 V355" fill="#2b211a" stroke="#d4af6a" stroke-opacity="0.4" stroke-width="3"/>
+  <path d="M310 355 V110 C310 30 490 30 490 110 V355" fill="#2b211a" stroke="#d4af6a" stroke-opacity="0.4" stroke-width="3"/>
+  <path d="M570 355 V110 C570 30 750 30 750 110 V355" fill="#2b211a" stroke="#d4af6a" stroke-opacity="0.4" stroke-width="3"/>
+  <!-- Hanging brass lanterns & water reflections -->
+  <line x1="140" y1="60" x2="140" y2="145" stroke="#d4af6a" stroke-width="3"/>
+  <circle cx="140" cy="175" r="56" fill="#f59e0b" fill-opacity="0.2"/>
+  <rect x="122" y="145" width="36" height="52" rx="14" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+  <line x1="400" y1="60" x2="400" y2="145" stroke="#d4af6a" stroke-width="3"/>
+  <circle cx="400" cy="175" r="68" fill="#f59e0b" fill-opacity="0.25"/>
+  <rect x="380" y="142" width="40" height="58" rx="16" fill="#fef08a" stroke="#b45309" stroke-width="3"/>
+  <line x1="660" y1="60" x2="660" y2="145" stroke="#d4af6a" stroke-width="3"/>
+  <circle cx="660" cy="175" r="56" fill="#f59e0b" fill-opacity="0.2"/>
+  <rect x="642" y="145" width="36" height="52" rx="14" fill="#fde68a" stroke="#b45309" stroke-width="3"/>
+  <ellipse cx="400" cy="425" rx="90" ry="14" fill="#fde68a" fill-opacity="0.22"/>
+  <ellipse cx="185" cy="425" rx="54" ry="10" fill="#fde68a" fill-opacity="0.16"/>
+  <ellipse cx="615" cy="425" rx="54" ry="10" fill="#fde68a" fill-opacity="0.16"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="rdBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fdf4ec"/>
+      <stop offset="100%" stop-color="#fffaf5"/>
+    </linearGradient>
+    <filter id="rdShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#9a3412" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#rdBg)"/>
+  <ellipse cx="400" cy="396" rx="165" ry="16" fill="#fed7aa" fill-opacity="0.45"/>
+  <g filter="url(#rdShadow)">
+    <!-- Artisan Tart Plate & Glazed Saffron Tart -->
+    <ellipse cx="348" cy="300" rx="126" ry="56" fill="#ffffff" stroke="#fde68a" stroke-width="5"/>
+    <path d="M276 286 C276 254 420 254 420 286 C420 318 276 318 276 286 Z" fill="#d97706"/>
+    <ellipse cx="348" cy="274" rx="68" ry="26" fill="#fbbf24"/>
+    <circle cx="348" cy="264" r="14" fill="#dc2626"/>
+    <!-- Botanical Craft Cooler Glass -->
+    <path d="M474 170 H548 L536 312 C535 322 526 330 516 330 H506 C496 330 487 322 486 312 L474 170 Z" fill="#ffffff" stroke="#fed7aa" stroke-width="4"/>
+    <path d="M480 218 H542 L532 308 C531 316 524 322 516 322 H506 C498 322 491 316 490 308 Z" fill="#fb7185" fill-opacity="0.72"/>
+    <circle cx="540" cy="170" r="20" fill="#facc15"/>
+  </g>
+</svg>

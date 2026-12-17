@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="sunbBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fffaf4"/>
+      <stop offset="100%" stop-color="#ffe9df"/>
+    </linearGradient>
+    <radialGradient id="sunbGlow" cx="400" cy="245" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e05d44" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffe9df" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sunbShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#9f3b27" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#sunbBg)"/>
+  <circle cx="400" cy="245" r="240" fill="url(#sunbGlow)"/>
+  <g filter="url(#sunbShadow)">
+    <rect x="210" y="150" width="380" height="200" rx="36" fill="#ffffff" stroke="#fed7aa" stroke-width="4"/>
+    <path d="M268 258 Q400 322 532 258" stroke="#2b7a78" stroke-width="6" stroke-linecap="round"/>
+    <rect x="292" y="220" width="44" height="58" rx="16" fill="#fffaf4" stroke="#e05d44" stroke-width="3"/>
+    <rect x="348" y="228" width="44" height="58" rx="16" fill="#fffaf4" stroke="#e05d44" stroke-width="3"/>
+    <rect x="408" y="228" width="44" height="58" rx="16" fill="#fffaf4" stroke="#2b7a78" stroke-width="3"/>
+    <rect x="464" y="220" width="44" height="58" rx="16" fill="#fffaf4" stroke="#2b7a78" stroke-width="3"/>
+  </g>
+</svg>

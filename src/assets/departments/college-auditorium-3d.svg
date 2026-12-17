@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="cauBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f7f3ea"/>
+      <stop offset="100%" stop-color="#fcfaf5"/>
+    </linearGradient>
+    <filter id="cauShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#5c4928" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#cauBg)"/>
+  <ellipse cx="400" cy="396" rx="170" ry="15" fill="#fde68a" fill-opacity="0.4"/>
+  <g filter="url(#cauShadow)">
+    <!-- Seminar Stage Screen & Acoustic Podium -->
+    <rect x="240" y="128" width="320" height="176" rx="24" fill="#ffffff" stroke="#e2e8f0" stroke-width="5"/>
+    <rect x="266" y="154" width="268" height="124" rx="14" fill="#263259"/>
+    <path d="M312 240 L366 196 L422 222 L486 178" stroke="#e09f3e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Speaker Lectern -->
+    <rect x="358" y="268" width="84" height="96" rx="16" fill="#e09f3e"/>
+    <rect x="344" y="256" width="112" height="22" rx="11" fill="#ffffff"/>
+  </g>
+</svg>

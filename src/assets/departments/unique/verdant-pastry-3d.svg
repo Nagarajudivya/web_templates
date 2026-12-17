@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="vpstSky" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fdf8ee"/>
+      <stop offset="100%" stop-color="#f4ead5"/>
+    </linearGradient>
+    <radialGradient id="vpstLight" cx="400" cy="190" r="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#vpstSky)"/>
+  <rect width="800" height="500" fill="url(#vpstLight)"/>
+  <rect x="0" y="335" width="800" height="165" fill="#e8dcc5"/>
+  <ellipse cx="400" cy="335" rx="260" ry="46" fill="#ffffff" stroke="#d6c5ad" stroke-width="5"/>
+  <!-- Artisan golden croissants & sourdough loaf -->
+  <ellipse cx="320" cy="275" rx="115" ry="62" fill="#d97706"/>
+  <path d="M250 260 Q320 225 390 260" stroke="#fef3c7" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="505" cy="292" rx="76" ry="46" fill="#f59e0b"/>
+  <ellipse cx="455" cy="322" rx="64" ry="34" fill="#fbbf24"/>
+</svg>

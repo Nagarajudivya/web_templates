@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="kdsBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fdf3ea"/>
+      <stop offset="100%" stop-color="#fffaf5"/>
+    </linearGradient>
+    <radialGradient id="kdsGlow" cx="400" cy="245" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#fdf3ea" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="kdsShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#9e6b43" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#kdsBg)"/>
+  <circle cx="400" cy="245" r="220" fill="url(#kdsGlow)"/>
+  <ellipse cx="400" cy="390" rx="165" ry="16" fill="#fed7aa" fill-opacity="0.4"/>
+  <g filter="url(#kdsShadow)">
+    <!-- Soft 3D Clay Play Blocks -->
+    <rect x="248" y="246" width="112" height="112" rx="28" fill="#ffffff" stroke="#fde68a" stroke-width="5" transform="rotate(-8 304 302)"/>
+    <circle cx="304" cy="302" r="26" fill="#fb923c" fill-opacity="0.85"/>
+    <rect x="372" y="244" width="116" height="116" rx="28" fill="#ffffff" stroke="#bfdbfe" stroke-width="5" transform="rotate(6 430 302)"/>
+    <path d="M430 272 L456 322 H404 Z" fill="#60a5fa" fill-opacity="0.85"/>
+    <rect x="314" y="138" width="110" height="110" rx="28" fill="#ffffff" stroke="#fbcfe8" stroke-width="5" transform="rotate(-4 369 193)"/>
+    <path d="M369 162 L378 182 L400 185 L384 200 L388 222 L369 211 L350 222 L354 200 L338 185 L360 182 Z" fill="#f472b6" fill-opacity="0.85"/>
+  </g>
+</svg>

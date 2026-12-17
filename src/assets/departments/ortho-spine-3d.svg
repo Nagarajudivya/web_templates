@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="osBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#edf5fc"/>
+      <stop offset="100%" stop-color="#f8fbff"/>
+    </linearGradient>
+    <radialGradient id="osGlow" cx="400" cy="245" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#edf5fc" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="osShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#4e6b99" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#osBg)"/>
+  <circle cx="400" cy="245" r="220" fill="url(#osGlow)"/>
+  <ellipse cx="400" cy="404" rx="110" ry="14" fill="#cbd5e1" fill-opacity="0.3"/>
+  <g filter="url(#osShadow)">
+    <!-- Soft 3D Aligned Spinal Vertebrae Stack -->
+    <path d="M400 105 C418 165 382 225 400 285 C414 335 394 372 400 392" stroke="#93c5fd" stroke-width="10" stroke-linecap="round" stroke-dasharray="10 10"/>
+    <rect x="348" y="114" width="104" height="32" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="3" transform="rotate(-6 400 130)"/>
+    <rect x="342" y="166" width="116" height="34" rx="17" fill="#ffffff" stroke="#e2e8f0" stroke-width="3" transform="rotate(4 400 183)"/>
+    <rect x="338" y="220" width="124" height="36" rx="18" fill="#ffffff" stroke="#60a5fa" stroke-width="4" transform="rotate(-3 400 238)"/>
+    <rect x="342" y="276" width="116" height="34" rx="17" fill="#ffffff" stroke="#e2e8f0" stroke-width="3" transform="rotate(3 400 293)"/>
+    <rect x="348" y="330" width="104" height="32" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="3"/>
+  </g>
+</svg>

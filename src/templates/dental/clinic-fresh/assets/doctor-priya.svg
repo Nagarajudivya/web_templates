@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <linearGradient id="bgP" x1="0" y1="0" x2="320" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e3f4f2"/>
+      <stop offset="100%" stop-color="#fafdfc"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#bgP)"/>
+  <circle cx="160" cy="144" r="64" fill="#292524"/>
+  <!-- White coat -->
+  <path d="M58 320 C64 248 106 222 160 222 C214 222 256 248 262 320 Z" fill="#ffffff" stroke="#d5e5e8" stroke-width="2"/>
+  <path d="M132 224 L160 282 L188 224 Z" fill="#14919b"/>
+  <!-- Neck & Face -->
+  <rect x="142" y="178" width="36" height="48" rx="16" fill="#dfab84"/>
+  <ellipse cx="160" cy="138" rx="43" ry="50" fill="#e8b791"/>
+  <!-- Hair -->
+  <path d="M116 132 C116 86 138 70 162 70 C188 70 205 90 204 132 C194 104 176 96 156 96 C136 96 124 108 116 132 Z" fill="#292524"/>
+  <circle cx="143" cy="136" r="3.5" fill="#1e293b"/>
+  <circle cx="177" cy="136" r="3.5" fill="#1e293b"/>
+  <path d="M145 158 C154 167 166 167 175 158" stroke="#965038" stroke-width="3" stroke-linecap="round"/>
+</svg>

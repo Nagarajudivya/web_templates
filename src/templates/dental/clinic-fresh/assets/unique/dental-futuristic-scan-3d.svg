@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="dfutBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050a14"/>
+      <stop offset="100%" stop-color="#0b162c"/>
+    </linearGradient>
+    <radialGradient id="dfutGlow" cx="400" cy="245" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0b162c" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="dfutShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#dfutBg)"/>
+  <circle cx="400" cy="245" r="240" fill="url(#dfutGlow)"/>
+  <g filter="url(#dfutShadow)">
+    <rect x="205" y="112" width="390" height="276" rx="26" fill="#091529" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="3"/>
+    <circle cx="400" cy="250" r="96" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="3" stroke-dasharray="10 8"/>
+    <path d="M352 214 C352 178 448 178 448 214 C448 260 428 312 400 312 C372 312 352 260 352 214 Z" fill="#22d3ee" fill-opacity="0.18" stroke="#67e8f9" stroke-width="4"/>
+    <line x1="255" y1="250" x2="545" y2="250" stroke="#22d3ee" stroke-width="3" stroke-opacity="0.75"/>
+    <circle cx="255" cy="250" r="6" fill="#22d3ee"/>
+    <circle cx="545" cy="250" r="6" fill="#22d3ee"/>
+  </g>
+</svg>

@@ -1,0 +1,102 @@
+.bar {
+    background: #0f2a2e;
+    color: #e4f0f2;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 0.86rem;
+}
+
+.inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem 1rem;
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 0.5rem 1rem;
+}
+
+.left {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.backLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.backLink:hover,
+.allCatsLink:hover {
+    color: #f4b740;
+}
+
+.allCatsLink {
+    color: #c2dce0;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.divider {
+    width: 1px;
+    height: 16px;
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.label {
+    color: #c2dce0;
+}
+
+.label strong {
+    color: #ffffff;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.secondaryBtn,
+.primaryBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.35rem 0.75rem;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.82rem;
+    text-decoration: none;
+}
+
+.secondaryBtn {
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+}
+
+.secondaryBtn:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.primaryBtn {
+    background: #f4b740;
+    color: #0f2a2e;
+}
+
+.primaryBtn:hover {
+    background: #f7c768;
+}
+
+.backLink:focus-visible,
+.secondaryBtn:focus-visible,
+.primaryBtn:focus-visible {
+    outline: 2px solid #f4b740;
+    outline-offset: 2px;
+}

@@ -1,0 +1,89 @@
+.section {
+    padding: clamp(4.25rem, 7vw, 6.25rem) 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.container {
+    max-width: 1360px;
+    margin: 0 auto;
+    padding: 0 clamp(1.25rem, 3vw, 2.5rem);
+}
+
+.grid {
+    display: grid;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+.eyebrow {
+    margin: 0 0 0.65rem;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #5eead4;
+}
+
+.title {
+    margin: 0 0 1.2rem;
+    font-size: clamp(1.85rem, 3.8vw, 2.75rem);
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+    color: #ffffff;
+}
+
+.bodyText {
+    margin: 0 0 1.1rem;
+    font-size: 1rem;
+    line-height: 1.72;
+    color: #94a3b8;
+}
+
+.pillarsCol {
+    display: grid;
+    gap: 1.15rem;
+}
+
+.pillarCard {
+    padding: 1.5rem 1.6rem;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(15, 22, 40, 0.75);
+}
+
+.pillarCard h3 {
+    margin: 0 0 0.45rem;
+    font-size: 1.08rem;
+    color: #ffffff;
+}
+
+.pillarCard p {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.62;
+    color: #94a3b8;
+}
+
+.tagsRow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 0.95rem;
+}
+
+.tag {
+    padding: 0.25rem 0.68rem;
+    border-radius: 999px;
+    background: rgba(20, 184, 166, 0.12);
+    border: 1px solid rgba(94, 234, 212, 0.26);
+    color: #5eead4;
+    font-size: 0.76rem;
+    font-weight: 600;
+}
+
+@media (min-width: 920px) {
+    .grid {
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 3.5rem;
+    }
+}

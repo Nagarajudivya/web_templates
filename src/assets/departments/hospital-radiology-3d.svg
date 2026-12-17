@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="hrBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ebf6f9"/>
+      <stop offset="100%" stop-color="#f8fcfd"/>
+    </linearGradient>
+    <filter id="hrShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0f5e6e" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#hrBg)"/>
+  <ellipse cx="400" cy="396" rx="165" ry="15" fill="#cbd5e1" fill-opacity="0.3"/>
+  <g filter="url(#hrShadow)">
+    <!-- Soft 3D MRI / CT Radiology Gantry Ring -->
+    <rect x="242" y="122" width="316" height="240" rx="54" fill="#ffffff" stroke="#e2e8f0" stroke-width="5"/>
+    <circle cx="400" cy="242" r="96" fill="#e6f4f7" stroke="#0f5e6e" stroke-width="10"/>
+    <circle cx="400" cy="242" r="56" fill="#093f4a"/>
+    <path d="M358 242 H382 L394 214 L410 270 L422 242 H442" stroke="#2dd4bf" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

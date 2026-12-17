@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="kidBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eef7f6"/>
+      <stop offset="100%" stop-color="#f7fbfa"/>
+    </linearGradient>
+    <radialGradient id="kidGlow" cx="400" cy="245" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#eef7f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="kidTooth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#eff4fb"/>
+      <stop offset="100%" stop-color="#d5e1f0"/>
+    </linearGradient>
+    <filter id="kidShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="15" flood-color="#5d7985" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#kidBg)"/>
+  <circle cx="400" cy="245" r="220" fill="url(#kidGlow)"/>
+  <ellipse cx="400" cy="390" rx="145" ry="16" fill="#cbd5e1" fill-opacity="0.28"/>
+  <g filter="url(#kidShadow)">
+    <!-- Parent Tooth -->
+    <g transform="rotate(-10 345 250)">
+      <path d="M294 140 C266 140 248 166 248 198 C248 230 262 252 270 282 C278 314 282 352 308 352 C324 352 328 308 346 308 C364 308 368 352 384 352 C410 352 414 314 422 282 C430 252 444 230 444 198 C444 166 426 140 398 140 C376 140 364 154 346 154 C328 154 316 140 294 140 Z" fill="url(#kidTooth)"/>
+      <path d="M294 158 C276 160 266 178 268 202 C270 220 282 226 290 216 C298 206 302 180 322 166 C310 160 302 157 294 158 Z" fill="#ffffff" fill-opacity="0.95"/>
+    </g>
+    <!-- Baby Tooth -->
+    <g transform="rotate(14 475 290)">
+      <path d="M442 224 C422 224 410 242 410 264 C410 286 420 302 426 322 C432 344 436 370 452 370 C464 370 466 340 478 340 C490 340 492 370 504 370 C520 370 524 344 530 322 C536 302 546 286 546 264 C546 242 534 224 514 224 C498 224 490 234 478 234 C466 234 458 224 442 224 Z" fill="url(#kidTooth)"/>
+    </g>
+  </g>
+  <!-- Soft pastel heart badge (matching Image 2 family card) -->
+  <path d="M524 148 C524 134 506 126 496 138 C486 126 468 134 468 148 C468 166 496 184 496 184 C496 184 524 166 524 148 Z" fill="#a78bfa"/>
+</svg>

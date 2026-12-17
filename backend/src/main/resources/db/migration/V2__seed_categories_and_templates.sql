@@ -1,0 +1,34 @@
+-- V2: Idempotent seed data for existing 8 business categories and 14 templates
+
+INSERT INTO categories (name, slug, description, image_url, active)
+VALUES
+    ('Dental Clinics', 'dental-clinics', 'Gentle, modern dental care websites with treatments, doctor profiles, clinic gallery, and instant booking.', '/assets/previews/dental-premium.jpg', TRUE),
+    ('Kindergartens', 'kindergartens', 'Warm, parent-friendly early-learning websites highlighting daily routines, classrooms, and campus tours.', '/assets/previews/kindergarten.jpg', TRUE),
+    ('Orthopaedic Clinics', 'orthopaedic-clinics', 'Structured specialist clinic designs focused on joint care, sports rehabilitation, and consultations.', '/assets/previews/orthopaedic.jpg', TRUE),
+    ('Schools', 'schools', 'Trustworthy public school websites showcasing academics, campus facilities, leadership, and admissions.', '/assets/previews/school.jpg', TRUE),
+    ('Restaurants', 'restaurants', 'Appetizing menu-first dining sites with signature dishes, opening hours, and table reservations.', '/assets/previews/restaurant.jpg', TRUE),
+    ('Hotels', 'hotels', 'Hospitality and boutique hotel showcases presenting room suites, amenities, local guides, and direct bookings.', '/assets/previews/hotel.jpg', TRUE),
+    ('Hospitals', 'hospitals', 'Accessible multi-department hospital sites built for emergency contacts, specialists, and OPD visits.', '/assets/previews/hospital.jpg', TRUE),
+    ('Colleges', 'colleges', 'Institutional higher-education websites covering degree programs, campus life, placements, and admissions.', '/assets/previews/college.jpg', TRUE)
+ON CONFLICT (slug) DO NOTHING;
+
+-- 6 Dental Clinic Designs
+INSERT INTO templates (category_id, name, slug, description, design_style, thumbnail_image_url, preview_image_url, demo_url, active)
+VALUES
+    ((SELECT id FROM categories WHERE slug = 'dental-clinics'), 'BrightSmile — Clean & Modern', 'clinic-fresh', 'Approachable family clinic website with light teal surfaces, doctor cards, clinic gallery, patient stories, and WhatsApp booking.', 'Clean & Modern', '/assets/previews/dental-hero.jpg', '/templates/clinic-fresh', '/dental/clinic-fresh', TRUE),
+    ((SELECT id FROM categories WHERE slug = 'dental-clinics'), 'Aurelia — Premium & Luxury', 'dental-premium', 'Warm ivory and champagne-gold editorial studio for cosmetic veneers, implants, and private concierge consultations.', 'Premium & Luxury', '/assets/previews/dental-premium.jpg', '/templates/dental-premium', '/dental/premium-luxury', TRUE),
+    ((SELECT id FROM categories WHERE slug = 'dental-clinics'), 'SunnyCare — Friendly & Family', 'dental-family', 'Cheerful coral-and-sage neighbourhood practice featuring an interactive Care by Age switcher for kids, teens, adults, and seniors.', 'Friendly & Family', '/assets/previews/dental-hero.jpg', '/templates/dental-family', '/dental/friendly-family', TRUE),
+    ((SELECT id FROM categories WHERE slug = 'dental-clinics'), 'Obsidian — Dark Premium', 'dental-dark', 'Midnight obsidian and brushed-gold studio design built for evening cosmetic clinics and high-privacy patient lounges.', 'Dark Premium', '/assets/previews/dental-premium.jpg', '/templates/dental-dark', '/dental/dark-premium', TRUE),
+    ((SELECT id FROM categories WHERE slug = 'dental-clinics'), 'Veritas — Minimal & Professional', 'dental-minimal', 'Swiss-grid monochrome and slate-blue clinical design with numbered sections, treatment durations, and structured standards.', 'Minimal & Professional', '/assets/previews/dental-hero.jpg', '/templates/dental-minimal', '/dental/minimal-professional', TRUE),
+    ((SELECT id FROM categories WHERE slug = 'dental-clinics'), 'NovaDent — Tech & Futuristic', 'dental-futuristic', 'Deep-space navy and electric-cyan 3D digital dentistry experience showcasing intraoral scans, CAD/CAM crowns, and CBCT guidance.', 'Tech & Futuristic', '/assets/previews/dental-hero.jpg', '/templates/dental-futuristic', '/dental/tech-futuristic', TRUE),
+
+    -- Representative templates across the other 7 categories
+    ((SELECT id FROM categories WHERE slug = 'kindergartens'), 'Little Sprouts — Warm & Playful', 'kindergarten-playful', 'Sunlit Montessori and early-learning website designed to reassure parents with daily routines, safety, and tour booking.', 'Warm & Joyful', '/assets/previews/kindergarten.jpg', '/templates/kindergarten-playful', '/sites/kindergartens', TRUE),
+    ((SELECT id FROM categories WHERE slug = 'kindergartens'), 'Oakwood — Calm Montessori', 'kindergarten-montessori', 'Soft sage and natural wood aesthetic tailored for Montessori preschools, parent handbooks, and outdoor discovery programs.', 'Natural & Minimal', '/assets/previews/kindergarten.jpg', '/templates/kindergarten-montessori', '/sites/kindergartens', TRUE),
+    ((SELECT id FROM categories WHERE slug = 'orthopaedic-clinics'), 'Kinesis — Clinical Precision', 'ortho-precision', 'Structured joint care, spine, and sports rehabilitation clinic layout with surgeon bios and diagnostic enquiry.', 'Clinical & Structured', '/assets/previews/orthopaedic.jpg', '/templates/ortho-precision', '/sites/orthopaedic-clinics', TRUE),
+    ((SELECT id FROM categories WHERE slug = 'schools'), 'Oakridge — Academic Campus', 'school-campus', 'Public K-12 school website highlighting academic stages, campus labs, sports facilities, and admissions enquiries.', 'Academic & Trustworthy', '/assets/previews/school.jpg', '/templates/school-campus', '/sites/schools', TRUE),
+    ((SELECT id FROM categories WHERE slug = 'restaurants'), 'Saffron & Ember — Modern Bistro', 'restaurant-bistro', 'Menu-first dining experience with signature dishes, chef story, opening hours, and WhatsApp table reservation.', 'Appetizing & Moody', '/assets/previews/restaurant.jpg', '/templates/restaurant-bistro', '/sites/restaurants', TRUE),
+    ((SELECT id FROM categories WHERE slug = 'hotels'), 'Solara Horizon — Boutique Stay', 'hotel-horizon', 'Boutique hospitality design showcasing city suites, courtyard dining, amenities, and direct stay enquiries.', 'Hospitality & Luxury', '/assets/previews/hotel.jpg', '/templates/hotel-horizon', '/sites/hotels', TRUE),
+    ((SELECT id FROM categories WHERE slug = 'hospitals'), 'Veritas — Multi-Specialty Care', 'hospital-carehub', 'Clear hospital portal built for fast access to 24/7 emergency helplines, medical departments, and OPD bookings.', 'Accessible Healthcare', '/assets/previews/hospital.jpg', '/templates/hospital-carehub', '/sites/hospitals', TRUE),
+    ((SELECT id FROM categories WHERE slug = 'colleges'), 'Crestview — Degree Institute', 'college-institute', 'Public college showcase highlighting degree programs, placement stats, campus facilities, and admissions guidance.', 'Modern Institutional', '/assets/previews/college.jpg', '/templates/college-institute', '/sites/colleges', TRUE)
+ON CONFLICT (slug) DO NOTHING;

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="dminBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f4f4f5"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <radialGradient id="dminGlow" cx="400" cy="245" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="dminShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#111827" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#dminBg)"/>
+  <circle cx="400" cy="245" r="240" fill="url(#dminGlow)"/>
+  <g filter="url(#dminShadow)">
+    <rect x="210" y="110" width="380" height="280" rx="8" fill="#ffffff" stroke="#18181b" stroke-width="3"/>
+    <line x1="400" y1="110" x2="400" y2="390" stroke="#d4d4d8" stroke-width="2"/>
+    <line x1="210" y1="220" x2="590" y2="220" stroke="#d4d4d8" stroke-width="2"/>
+    <rect x="242" y="142" width="52" height="52" rx="4" fill="#1d4ed8"/>
+    <rect x="312" y="150" width="60" height="14" rx="2" fill="#111827"/>
+    <rect x="312" y="174" width="44" height="10" rx="2" fill="#9ca3af"/>
+    <path d="M465 155 C465 135 515 135 515 155 C515 182 505 204 490 204 C475 204 465 182 465 155 Z" fill="#1d4ed8" fill-opacity="0.18" stroke="#1d4ed8" stroke-width="3"/>
+    <rect x="242" y="250" width="128" height="104" rx="4" fill="#f4f4f5"/>
+    <rect x="430" y="250" width="128" height="18" rx="2" fill="#111827"/>
+    <rect x="430" y="284" width="108" height="12" rx="2" fill="#6b7280"/>
+    <rect x="430" y="310" width="90" height="12" rx="2" fill="#9ca3af"/>
+  </g>
+</svg>

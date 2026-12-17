@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="clnBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ecf7f6"/>
+      <stop offset="100%" stop-color="#f8fdfc"/>
+    </linearGradient>
+    <radialGradient id="clnGlow" cx="400" cy="245" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ecf7f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="clnTooth" x1="320" y1="125" x2="480" y2="375" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#eef5fa"/>
+      <stop offset="100%" stop-color="#d4e2ef"/>
+    </linearGradient>
+    <filter id="clnShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#5b7a8c" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#clnBg)"/>
+  <circle cx="400" cy="245" r="220" fill="url(#clnGlow)"/>
+  <ellipse cx="400" cy="390" rx="115" ry="16" fill="#cbd5e1" fill-opacity="0.28"/>
+  <g filter="url(#clnShadow)" transform="rotate(8 400 250)">
+    <path d="M340 132 C308 132 288 160 288 198 C288 234 304 258 313 292 C322 328 328 370 356 370 C376 370 380 318 400 318 C420 318 424 370 444 370 C472 370 478 328 487 292 C496 258 512 234 512 198 C512 160 492 132 460 132 C436 132 420 150 400 150 C380 150 364 132 340 132 Z" fill="url(#clnTooth)"/>
+    <path d="M338 152 C316 154 306 176 308 206 C310 226 324 236 334 224 C344 210 348 180 370 164 C358 156 348 151 338 152 Z" fill="#ffffff" fill-opacity="0.95"/>
+  </g>
+  <!-- Airy pastel sparkles -->
+  <path d="M524 132 L532 154 L554 162 L532 170 L524 192 L516 170 L494 162 L516 154 Z" stroke="#14b8a6" stroke-width="4" stroke-linejoin="round" fill="#ccfbf1"/>
+  <path d="M274 282 L279 295 L292 300 L279 305 L274 318 L269 305 L256 300 L269 295 Z" stroke="#0d9488" stroke-width="3" stroke-linejoin="round" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="orBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e9f2fc"/>
+      <stop offset="100%" stop-color="#f7faff"/>
+    </linearGradient>
+    <radialGradient id="orGlow" cx="400" cy="245" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#e9f2fc" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="orShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#3b5e8c" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#orBg)"/>
+  <circle cx="400" cy="245" r="220" fill="url(#orGlow)"/>
+  <ellipse cx="400" cy="396" rx="155" ry="15" fill="#bfdbfe" fill-opacity="0.4"/>
+  <g filter="url(#orShadow)">
+    <!-- Soft 3D Physio Kettlebell & Stability Orb -->
+    <circle cx="340" cy="256" r="102" fill="#60a5fa"/>
+    <ellipse cx="305" cy="212" rx="34" ry="20" transform="rotate(-24 305 212)" fill="#ffffff" fill-opacity="0.45"/>
+    <!-- 3D Strength Dumbbell -->
+    <g transform="rotate(-18 495 275)">
+      <rect x="448" y="264" width="94" height="22" rx="11" fill="#e2e8f0"/>
+      <rect x="424" y="232" width="32" height="86" rx="14" fill="#1e3a8a"/>
+      <rect x="534" y="232" width="32" height="86" rx="14" fill="#1e3a8a"/>
+    </g>
+  </g>
+</svg>

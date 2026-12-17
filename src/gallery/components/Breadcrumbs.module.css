@@ -1,0 +1,40 @@
+.nav {
+    margin-bottom: 1.25rem;
+}
+
+.list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.86rem;
+}
+
+.item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+.link {
+    color: #94a3b8;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.link:hover {
+    color: #5eead4;
+    text-decoration: underline;
+}
+
+.current {
+    color: #f8fafc;
+    font-weight: 600;
+}
+
+.sep {
+    color: #475569;
+}

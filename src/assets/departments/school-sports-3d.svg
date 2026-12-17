@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="ssBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eef5f0"/>
+      <stop offset="100%" stop-color="#f9fcf9"/>
+    </linearGradient>
+    <filter id="ssShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#4e7356" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#ssBg)"/>
+  <ellipse cx="400" cy="396" rx="155" ry="15" fill="#bbf7d0" fill-opacity="0.45"/>
+  <g filter="url(#ssShadow)">
+    <!-- Soft 3D Athletics Trophy Cup & Basketball -->
+    <circle cx="332" cy="272" r="82" fill="#f97316"/>
+    <path d="M250 272 H414 M332 190 V354 M274 214 C308 248 308 296 274 330 M390 214 C356 248 356 296 390 330" stroke="#7c2d12" stroke-width="5" stroke-opacity="0.38" fill="none"/>
+    <!-- 3D Golden Trophy -->
+    <path d="M438 158 H558 V212 C558 248 532 276 498 276 C464 276 438 248 438 212 V158 Z" fill="#fbbf24" stroke="#ffffff" stroke-width="4"/>
+    <rect x="486" y="274" width="24" height="44" rx="6" fill="#f59e0b"/>
+    <rect x="456" y="316" width="84" height="28" rx="10" fill="#1e3a5f"/>
+  </g>
+</svg>

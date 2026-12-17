@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="dmsSky" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1b1512"/>
+      <stop offset="100%" stop-color="#0b0d14"/>
+    </linearGradient>
+    <radialGradient id="dmsLight" cx="400" cy="190" r="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#dmsSky)"/>
+  <rect width="800" height="500" fill="url(#dmsLight)"/>
+  <!-- Warm architectural bedroom interior -->
+  <rect x="0" y="340" width="800" height="160" fill="#17120f"/>
+  <path d="M90 340 V120 C90 48 250 48 250 120 V340 Z" fill="#2c2118" stroke="#d4af6a" stroke-opacity="0.35" stroke-width="3"/>
+  <path d="M550 340 V120 C550 48 710 48 710 120 V340 Z" fill="#2c2118" stroke="#d4af6a" stroke-opacity="0.35" stroke-width="3"/>
+  <!-- Window twilight glow -->
+  <path d="M112 318 V128 C112 72 228 72 228 128 V318 Z" fill="#1d2840"/>
+  <path d="M572 318 V128 C572 72 688 72 688 128 V318 Z" fill="#1d2840"/>
+  <circle cx="170" cy="140" r="18" fill="#fef3c7" fill-opacity="0.6"/>
+  <circle cx="630" cy="140" r="18" fill="#fef3c7" fill-opacity="0.6"/>
+  <!-- Carved headboard & king bed -->
+  <path d="M230 315 V150 C230 110 570 110 570 150 V315 Z" fill="#3a281c" stroke="#d4af6a" stroke-opacity="0.5" stroke-width="3"/>
+  <rect x="200" y="255" width="400" height="135" rx="22" fill="#f3ede2"/>
+  <rect x="200" y="325" width="400" height="65" rx="16" fill="#c2954e"/>
+  <rect x="242" y="218" width="142" height="58" rx="16" fill="#ffffff" stroke="#e5dccb" stroke-width="3"/>
+  <rect x="416" y="218" width="142" height="58" rx="16" fill="#ffffff" stroke="#e5dccb" stroke-width="3"/>
+  <!-- Glowing brass bedside lamps -->
+  <circle cx="152" cy="245" r="46" fill="#fbbf24" fill-opacity="0.16"/>
+  <rect x="136" y="232" width="32" height="36" rx="8" fill="#fde68a"/>
+  <rect x="148" y="268" width="8" height="44" fill="#d4af6a"/>
+  <circle cx="648" cy="245" r="46" fill="#fbbf24" fill-opacity="0.16"/>
+  <rect x="632" y="232" width="32" height="36" rx="8" fill="#fde68a"/>
+  <rect x="644" y="268" width="8" height="44" fill="#d4af6a"/>
+</svg>

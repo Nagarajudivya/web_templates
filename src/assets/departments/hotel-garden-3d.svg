@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="hgBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ecf6f1"/>
+      <stop offset="100%" stop-color="#f8fcfa"/>
+    </linearGradient>
+    <filter id="hgShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#2c5e4c" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#hgBg)"/>
+  <g filter="url(#hgShadow)">
+    <!-- Reflection Courtyard Pond & Stepping Stones -->
+    <ellipse cx="400" cy="306" rx="206" ry="72" fill="#99f6e4" stroke="#ffffff" stroke-width="6"/>
+    <ellipse cx="328" cy="306" rx="36" ry="18" fill="#ffffff" fill-opacity="0.88"/>
+    <ellipse cx="408" cy="316" rx="40" ry="20" fill="#ffffff" fill-opacity="0.88"/>
+    <ellipse cx="484" cy="298" rx="34" ry="17" fill="#ffffff" fill-opacity="0.88"/>
+    <!-- Botanical Palms / Arches -->
+    <circle cx="290" cy="186" r="64" fill="#4ade80" fill-opacity="0.72"/>
+    <circle cx="510" cy="176" r="72" fill="#2dd4bf" fill-opacity="0.68"/>
+  </g>
+</svg>

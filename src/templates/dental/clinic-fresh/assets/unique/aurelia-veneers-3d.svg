@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="aurvBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#faf7f2"/>
+      <stop offset="100%" stop-color="#f3eadc"/>
+    </linearGradient>
+    <radialGradient id="aurvGlow" cx="400" cy="245" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b48a4e" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#f3eadc" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="aurvShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#7c5e2b" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#aurvBg)"/>
+  <circle cx="400" cy="245" r="240" fill="url(#aurvGlow)"/>
+  <g filter="url(#aurvShadow)">
+    <rect x="220" y="140" width="360" height="220" rx="28" fill="#ffffff" stroke="#e6d6bc" stroke-width="4"/>
+    <rect x="260" y="190" width="60" height="120" rx="24" fill="#faf7f2" stroke="#b48a4e" stroke-width="3"/>
+    <rect x="334" y="180" width="60" height="130" rx="24" fill="#fffdf9" stroke="#b48a4e" stroke-width="3"/>
+    <rect x="408" y="180" width="60" height="130" rx="24" fill="#f7efe2" stroke="#b48a4e" stroke-width="3"/>
+    <rect x="482" y="190" width="60" height="120" rx="24" fill="#efe2cd" stroke="#8f6930" stroke-width="3"/>
+  </g>
+</svg>

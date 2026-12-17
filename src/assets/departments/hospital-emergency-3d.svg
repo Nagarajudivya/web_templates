@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="heBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fdf1f1"/>
+      <stop offset="100%" stop-color="#fffafa"/>
+    </linearGradient>
+    <filter id="heShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#991b1b" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#heBg)"/>
+  <ellipse cx="400" cy="396" rx="165" ry="15" fill="#fecaca" fill-opacity="0.45"/>
+  <g filter="url(#heShadow)">
+    <!-- Soft 3D Emergency Medical Shield & Pulse -->
+    <rect x="262" y="136" width="276" height="224" rx="46" fill="#ffffff" stroke="#fecaca" stroke-width="5"/>
+    <circle cx="400" cy="248" r="78" fill="#fef2f2"/>
+    <rect x="384" y="196" width="32" height="104" rx="12" fill="#dc2626"/>
+    <rect x="348" y="232" width="104" height="32" rx="12" fill="#dc2626"/>
+    <!-- Top 24/7 siren beacon accent -->
+    <rect x="364" y="114" width="72" height="30" rx="15" fill="#dc2626"/>
+  </g>
+</svg>

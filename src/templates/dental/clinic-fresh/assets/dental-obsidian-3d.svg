@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="obsBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090b10"/>
+      <stop offset="100%" stop-color="#161d2c"/>
+    </linearGradient>
+    <radialGradient id="obsGlow" cx="480" cy="240" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e2b872" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#090b10" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="obsGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7dfb0"/>
+      <stop offset="100%" stop-color="#c49449"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#obsBg)"/>
+  <circle cx="480" cy="240" r="240" fill="url(#obsGlow)"/>
+  <circle cx="520" cy="240" r="155" stroke="url(#obsGold)" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 8"/>
+  <!-- Champagne Gold Precision Veneer & Smile Halo -->
+  <path d="M476 156 C452 156 438 176 438 204 C438 230 450 250 456 274 C462 300 466 332 488 332 C502 332 506 296 520 296 C534 296 538 332 552 332 C574 332 578 300 584 274 C590 250 602 230 602 204 C602 176 588 156 564 156 C546 156 534 168 520 168 C506 168 494 156 476 156 Z" fill="#1e2638" stroke="url(#obsGold)" stroke-width="4"/>
+  <path d="M620 138 L626 156 L644 162 L626 168 L620 186 L614 168 L596 162 L614 156 Z" fill="#e2b872"/>
+</svg>

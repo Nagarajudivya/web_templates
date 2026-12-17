@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="kaBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fff4ea"/>
+      <stop offset="100%" stop-color="#fffaf5"/>
+    </linearGradient>
+    <radialGradient id="kaGlow" cx="400" cy="245" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#fff4ea" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="kaShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#9e6233" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#kaBg)"/>
+  <circle cx="400" cy="245" r="220" fill="url(#kaGlow)"/>
+  <ellipse cx="400" cy="396" rx="160" ry="16" fill="#fed7aa" fill-opacity="0.4"/>
+  <g filter="url(#kaShadow)">
+    <!-- Soft 3D Art Palette -->
+    <path d="M268 250 C252 178 320 124 410 126 C504 128 564 186 552 252 C542 308 492 346 434 340 C412 338 400 314 382 314 C362 314 352 346 320 340 C286 334 276 286 268 250 Z" fill="#ffffff" stroke="#fde68a" stroke-width="5"/>
+    <circle cx="330" cy="204" r="22" fill="#f97316"/>
+    <circle cx="404" cy="172" r="22" fill="#eab308"/>
+    <circle cx="478" cy="196" r="22" fill="#38bdf8"/>
+    <circle cx="496" cy="264" r="22" fill="#a855f7"/>
+    <circle cx="334" cy="276" r="18" fill="#fef3c7" stroke="#fed7aa" stroke-width="4"/>
+    <!-- Pastel 3D Paintbrush -->
+    <g transform="rotate(32 510 280)">
+      <rect x="498" y="185" width="22" height="175" rx="11" fill="#fb923c"/>
+      <rect x="496" y="160" width="26" height="32" rx="6" fill="#e2e8f0"/>
+      <path d="M509 116 C524 134 526 154 522 164 H496 C492 154 494 134 509 116 Z" fill="#f43f5e"/>
+    </g>
+  </g>
+</svg>

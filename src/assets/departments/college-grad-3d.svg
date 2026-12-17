@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="colBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eef0f9"/>
+      <stop offset="100%" stop-color="#f8f9fd"/>
+    </linearGradient>
+    <radialGradient id="colGlow" cx="400" cy="245" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#eef0f9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="colCap" x1="250" y1="130" x2="550" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b4c80"/>
+      <stop offset="100%" stop-color="#1e294b"/>
+    </linearGradient>
+    <filter id="colShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#263259" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#colBg)"/>
+  <circle cx="400" cy="245" r="220" fill="url(#colGlow)"/>
+  <ellipse cx="400" cy="392" rx="155" ry="16" fill="#cbd5e1" fill-opacity="0.32"/>
+  <g filter="url(#colShadow)" transform="rotate(-6 400 245)">
+    <!-- Soft 3D Diploma Scroll -->
+    <rect x="275" y="294" width="250" height="52" rx="26" fill="#ffffff" stroke="#e2e8f0" stroke-width="4"/>
+    <rect x="386" y="290" width="28" height="60" rx="8" fill="#eab308"/>
+    <!-- 3D Mortarboard Cap Base -->
+    <path d="M312 222 V264 C312 284 352 298 400 298 C448 298 488 284 488 264 V222 Z" fill="#263259"/>
+    <!-- 3D Mortarboard Top Diamond -->
+    <path d="M400 132 L560 198 L400 264 L240 198 Z" fill="url(#colCap)" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Gold Tassel -->
+    <circle cx="400" cy="198" r="9" fill="#eab308"/>
+    <path d="M400 198 L518 228 V282" stroke="#eab308" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="518" cy="288" r="10" fill="#eab308"/>
+  </g>
+</svg>

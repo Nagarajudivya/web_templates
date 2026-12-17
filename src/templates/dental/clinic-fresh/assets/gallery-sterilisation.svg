@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="strBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f1eefc"/>
+      <stop offset="100%" stop-color="#f9f8ff"/>
+    </linearGradient>
+    <radialGradient id="strGlow" cx="400" cy="245" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f1eefc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="strShield" x1="300" y1="120" x2="500" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="68%" stop-color="#eef5fb"/>
+      <stop offset="100%" stop-color="#d7e3f3"/>
+    </linearGradient>
+    <filter id="strShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#6b689c" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#strBg)"/>
+  <circle cx="400" cy="245" r="220" fill="url(#strGlow)"/>
+  <ellipse cx="400" cy="396" rx="110" ry="15" fill="#cbd5e1" fill-opacity="0.28"/>
+  <g filter="url(#strShadow)" transform="rotate(-6 400 250)">
+    <!-- Soft 3D Hygiene Shield -->
+    <path d="M400 124 L506 164 V246 C506 314 458 362 400 384 C342 362 294 314 294 246 V164 L400 124 Z" fill="url(#strShield)" stroke="#ffffff" stroke-width="5"/>
+    <!-- Inner soft mint check seal -->
+    <circle cx="400" cy="248" r="56" fill="#e6f7f4"/>
+    <path d="M376 249 L393 266 L426 232" stroke="#14b8a6" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

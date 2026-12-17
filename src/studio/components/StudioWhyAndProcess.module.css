@@ -1,0 +1,156 @@
+.section,
+.processSection {
+    padding: clamp(4.25rem, 7vw, 6.25rem) 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.processSection {
+    background: linear-gradient(180deg, rgba(13, 19, 36, 0.72) 0%, #050814 100%);
+}
+
+.container {
+    max-width: 1360px;
+    margin: 0 auto;
+    padding: 0 clamp(1.25rem, 3vw, 2.5rem);
+}
+
+.header {
+    max-width: 700px;
+    margin-bottom: 2.5rem;
+}
+
+.eyebrow,
+.eyebrowAlt {
+    margin: 0 0 0.65rem;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.eyebrow {
+    color: #5eead4;
+}
+
+.eyebrowAlt {
+    color: #c4b5fd;
+}
+
+.title {
+    margin: 0 0 0.85rem;
+    font-size: clamp(1.85rem, 3.8vw, 2.7rem);
+    line-height: 1.14;
+    letter-spacing: -0.025em;
+    color: #ffffff;
+}
+
+.subtitle {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.65;
+    color: #94a3b8;
+}
+
+.whyGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(285px, 1fr));
+    gap: 1.35rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.whyCard {
+    padding: 1.6rem;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(15, 22, 40, 0.72);
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.whyCard:hover {
+    transform: translateY(-3px);
+    border-color: rgba(94, 234, 212, 0.4);
+}
+
+.whyTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.whyIndex {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #a78bfa;
+}
+
+.whyCheck {
+    display: inline-grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: rgba(20, 184, 166, 0.16);
+    color: #5eead4;
+}
+
+.whyTitle {
+    margin: 0 0 0.5rem;
+    font-size: 1.12rem;
+    color: #ffffff;
+}
+
+.whyDesc {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: #94a3b8;
+}
+
+.timeline {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.stepCard {
+    position: relative;
+    padding: 1.5rem;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(13, 19, 36, 0.85);
+}
+
+.stepBadge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.28rem 0.72rem;
+    margin-bottom: 1rem;
+    border-radius: 999px;
+    background: linear-gradient(135deg, rgba(20, 184, 166, 0.2), rgba(139, 92, 246, 0.22));
+    border: 1px solid rgba(94, 234, 212, 0.32);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #5eead4;
+}
+
+.stepTitle {
+    margin: 0 0 0.45rem;
+    font-size: 1.15rem;
+    color: #ffffff;
+}
+
+.stepDesc {
+    margin: 0;
+    font-size: 0.91rem;
+    line-height: 1.58;
+    color: #94a3b8;
+}

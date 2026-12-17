@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="krBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fdf1f6"/>
+      <stop offset="100%" stop-color="#fff9fb"/>
+    </linearGradient>
+    <radialGradient id="krGlow" cx="400" cy="245" r="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#fdf1f6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="krShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#9c5577" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#krBg)"/>
+  <circle cx="400" cy="245" r="220" fill="url(#krGlow)"/>
+  <ellipse cx="400" cy="390" rx="165" ry="15" fill="#fbcfe8" fill-opacity="0.4"/>
+  <g filter="url(#krShadow)" transform="rotate(-4 400 250)">
+    <!-- Soft 3D Picture Storybook -->
+    <path d="M225 162 C288 144 348 152 400 182 V348 C348 322 288 318 225 334 V162 Z" fill="#ffffff" stroke="#fbcfe8" stroke-width="5"/>
+    <path d="M575 162 C512 144 452 152 400 182 V348 C452 322 512 318 575 334 V162 Z" fill="#ffffff" stroke="#fde68a" stroke-width="5"/>
+    <circle cx="312" cy="238" r="36" fill="#fef3c7"/>
+    <path d="M460 226 H528 M460 256 H512" stroke="#f472b6" stroke-width="10" stroke-linecap="round"/>
+    <!-- Floating pastel stars -->
+    <path d="M400 112 L408 130 L428 133 L414 146 L417 166 L400 156 L383 166 L386 146 L372 133 L392 130 Z" fill="#fbbf24"/>
+  </g>
+</svg>

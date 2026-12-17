@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="auriBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8f3eb"/>
+      <stop offset="100%" stop-color="#efe4d2"/>
+    </linearGradient>
+    <radialGradient id="auriGlow" cx="400" cy="245" r="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8f6930" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#efe4d2" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="auriShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#5c421a" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#auriBg)"/>
+  <circle cx="400" cy="245" r="240" fill="url(#auriGlow)"/>
+  <g filter="url(#auriShadow)">
+    <rect x="240" y="128" width="320" height="244" rx="30" fill="#ffffff" stroke="#e2cfb1" stroke-width="4"/>
+    <path d="M356 178 C356 150 444 150 444 178 C444 214 430 232 400 232 C370 232 356 214 356 178 Z" fill="#faf7f2" stroke="#b48a4e" stroke-width="4"/>
+    <rect x="382" y="238" width="36" height="92" rx="12" fill="#8f6930"/>
+    <line x1="376" y1="262" x2="424" y2="262" stroke="#faf7f2" stroke-width="4"/>
+    <line x1="376" y1="286" x2="424" y2="286" stroke="#faf7f2" stroke-width="4"/>
+    <line x1="376" y1="310" x2="424" y2="310" stroke="#faf7f2" stroke-width="4"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="crbBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2effc"/>
+      <stop offset="100%" stop-color="#faf8ff"/>
+    </linearGradient>
+    <filter id="crbShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#3730a3" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#crbBg)"/>
+  <ellipse cx="400" cy="396" rx="150" ry="15" fill="#ddd6fe" fill-opacity="0.38"/>
+  <g filter="url(#crbShadow)">
+    <!-- Soft 3D Robotics & Engineering Arm -->
+    <rect x="276" y="334" width="164" height="36" rx="18" fill="#263259"/>
+    <path d="M358 334 L318 228 L448 164 L496 204" stroke="#ffffff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M358 334 L318 228 L448 164 L496 204" stroke="#6366f1" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="318" cy="228" r="22" fill="#e09f3e" stroke="#ffffff" stroke-width="5"/>
+    <circle cx="448" cy="164" r="22" fill="#e09f3e" stroke="#ffffff" stroke-width="5"/>
+    <circle cx="508" cy="218" r="18" fill="#263259"/>
+  </g>
+</svg>
