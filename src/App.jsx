@@ -1,12 +1,11 @@
 import { Component, Suspense, lazy, useEffect } from 'react'
 import { Routes, Route, Link, useLocation } from 'react-router-dom'
-import StudioHomePage from './studio/StudioHomePage.jsx'
 import GalleryPage from './gallery/GalleryPage.jsx'
 import CategoryGalleryPage from './gallery/pages/CategoryGalleryPage.jsx'
 import TemplatePreviewPage from './gallery/pages/TemplatePreviewPage.jsx'
 import ContactPage from './gallery/pages/ContactPage.jsx'
 import LoginPage from './gallery/pages/LoginPage.jsx'
-import { AuthProvider } from './shared/context/AuthContext.jsx'
+import { AuthProvider, useAuth } from './shared/context/AuthContext.jsx'
 import templates from './templates/registry.js'
 
 const DepartmentSiteRoute = lazy(() => import('./templates/department/DepartmentSiteRoute.jsx'))
@@ -61,7 +60,7 @@ class AppErrorBoundary extends Component {
                 textDecoration: 'none',
               }}
             >
-              Reload Studio
+              Reload Gallery
             </a>
           </div>
         </main>
@@ -108,31 +107,34 @@ function NotFoundPage() {
           textDecoration: 'none',
         }}
       >
-        Back to LocalCraft Studio
+        Back to Home
       </Link>
     </main>
   )
 }
 
 function AppRoutes() {
+  const { isAuthenticated } = useAuth()
   const { pathname } = useLocation()
   const availableTemplates = templates.filter(
     (template) => template.status === 'available' && template.component && template.path,
   )
 
+  if (!isAuthenticated) {
+    return <LoginPage />
+  }
+
   return (
     <AppErrorBoundary resetKey={pathname}>
-      {/* Suspense shows the fallback while a lazy template or 3D canvas is loading */}
+      {/* Suspense shows the fallback while a lazy template is downloading */}
       <Suspense fallback={<p style={{ padding: '2rem', color: '#e2e8f0' }}>Loading…</p>}>
         <ScrollManager />
         <Routes>
-          <Route path="/" element={<StudioHomePage />} />
-          <Route path="/gallery" element={<GalleryPage />} />
+          <Route path="/" element={<GalleryPage />} />
           <Route path="/categories/:categorySlug" element={<CategoryGalleryPage />} />
           <Route path="/sites/:deptSlug" element={<DepartmentSiteRoute />} />
           <Route path="/templates/:slug" element={<TemplatePreviewPage />} />
           <Route path="/contact" element={<ContactPage />} />
-          <Route path="/login" element={<LoginPage />} />
           {availableTemplates.map((template) => (
             <Route
               key={template.path}

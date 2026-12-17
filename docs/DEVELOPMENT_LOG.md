@@ -4,43 +4,6 @@ Use this log to record every significant feature, architecture update, bug fix, 
 
 ---
 
-## 2026-12-16 - LocalCraft Studio Interactive 3D Agency Portfolio Homepage
-
-### Feature Overview
-Transformed the public entry (`/`) into the **LocalCraft Studio** 3D web design agency portfolio (`"Local Ideas. Remarkable Digital Experiences."`) while preserving all 20 existing website templates (`/dental/*`, `/sites/*`), category galleries (`/categories/:slug`), device previews (`/templates/:slug`), full gallery view (`/gallery`), `/contact`, `/login`, and the Spring Boot backend.
-
-### Files Created
-- `src/studio/StudioHomePage.jsx` & `StudioHomePage.module.css`
-- `src/studio/data/studioPortfolioData.js`
-- `src/studio/services/enquiryApi.js`
-- `src/studio/components/StudioNavbar.jsx` & `StudioNavbar.module.css`
-- `src/studio/components/StudioHero.jsx`, `StudioHeroCanvas.jsx` (lazy-loaded React Three Fiber + Drei 3D floating Desktop Monitor, Laptop, Tablet, Mobile Phone displaying actual Dental/School/Kindergarten project screenshots), & `StudioHero.module.css`
-- `src/studio/components/StudioIntro.jsx` & `StudioIntro.module.css`
-- `src/studio/components/StudioServices.jsx` & `StudioServices.module.css`
-- `src/studio/components/StudioIndustries.jsx` & `StudioIndustries.module.css`
-- `src/studio/components/StudioTemplates.jsx` & `StudioTemplates.module.css`
-- `src/studio/components/StudioWork.jsx` & `StudioWork.module.css`
-- `src/studio/components/StudioWhyAndProcess.jsx` & `StudioWhyAndProcess.module.css` (GSAP ScrollTrigger 5-step process timeline)
-- `src/studio/components/StudioAbout.jsx` & `StudioAbout.module.css`
-- `src/studio/components/StudioContact.jsx` & `StudioContact.module.css` (9-field customization brief wired to `POST /api/customization-requests` + WhatsApp fallback)
-- `src/studio/components/StudioFaq.jsx` & `StudioFaq.module.css` (Framer Motion accessible accordion)
-- `src/studio/components/StudioFooter.jsx` & `StudioFooter.module.css`
-
-### Files Modified
-- `package.json` & `package-lock.json` (added `three`, `@react-three/fiber@^9`, `@react-three/drei@^10`, `gsap`, `framer-motion`)
-- `src/App.jsx` (mounted `<StudioHomePage />` publicly at `/` and moved `<GalleryPage />` to `/gallery`, preserving all routes)
-- `index.html` (updated page title and agency meta description)
-
-### Testing
-- `npm run lint` passed with 0 errors and 0 warnings.
-- `npm run build` transformed 1230 modules cleanly in 1.40s, code-splitting `StudioHeroCanvas` into its own lazy chunk.
-- Verified `StudioHomePage`, `GalleryPage`, and `ClinicFreshApp` SSR renders cleanly with `renderToString`.
-
-### Current Status
-Completed (Frontend 3D agency portfolio, preserved routes, and Spring Boot API enquiry client; database persistence depends on running the Spring Boot server on port `8080`).
-
----
-
 ## 2026-12-14 - Homepage Redesign, Enlarged Cards, Unique Department Imagery & Frontend Session Login
 
 ### Feature Overview
